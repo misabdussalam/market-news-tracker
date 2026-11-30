@@ -1,0 +1,51 @@
+MARKET UPDATE - 30 November 2026, 03:00 WIB
+
+USD/IDR: 18375 (+3.77%)
+
+DETAIL IHSG vs KAWASAN ASIA:
+  IHSG: 5380.81 (+0.79%)
+  vs Nikkei 225 (Jepang): +1.28% (selisih -0.49 poin %)
+  vs Hang Seng (Hong Kong): +0.14% (selisih +0.65 poin %)
+  vs Shanghai Composite (China): +0.16% (selisih +0.63 poin %)
+  vs Straits Times (Singapura): +0.38% (selisih +0.41 poin %)
+  Kesimpulan: IHSG unggul dari: Hang Seng (Hong Kong), Shanghai Composite (China), Straits Times (Singapura); tertinggal dari: Nikkei 225 (Jepang).
+
+TOP GAINERS (semua kategori):
+  + Petrindo Jaya Kreasi (CUAN) [Saham - Prajogo Pangestu]: +6.52%
+  + Petrosea (PTRO) [Saham - Prajogo Pangestu]: +5.17%
+  + Barito Renewables Energy (BREN) [Saham - Prajogo Pangestu]: +5.07%
+  + USD/IDR [Forex]: +3.77%
+  + EEM - Emerging Markets ETF [Indeks Saham - Global]: +3.01%
+
+TOP LOSERS (semua kategori):
+  - VIX - Index Volatilitas [Volatilitas]: -11.16%
+  - Minyak Brent [Komoditas]: -4.55%
+  - Barito Pacific (BRPT) [Saham - Prajogo Pangestu]: -1.27%
+  - TLT - US Treasury 20Y+ ETF [Obligasi/Yield]: -1.18%
+  - US 3M T-Bill Yield [Obligasi/Yield]: -0.05%
+
+FOLLOW THE MONEY - ANALISIS ARUS DANA:
+  - DXY naik +0.15% -> dolar menguat, biasanya tekan aset berisiko & komoditas (risk-off)
+  - Yield US10Y naik +1.82% -> ekspektasi suku bunga/inflasi tinggi, tekan saham & emas (risk-off)
+  - VIX turun -11.16% -> kecemasan pasar mereda (risk-on)
+  - HYG (obligasi high yield) naik +0.12% -> spread kredit menyempit, nafsu risiko investor meningkat (risk-on)
+  - Tembaga (Dr. Copper) naik +1.40% -> ekspektasi permintaan industri/pertumbuhan global menguat (risk-on)
+  - USD/JPY naik +0.13% (Yen melemah) -> carry trade aktif, nafsu risiko tinggi (risk-on)
+  - Emas +1.33% & BTC +1.74% bergerak searah -> sinyal campuran, tidak dominan satu arah
+  - IHSG tertinggal -0.81 poin % dari S&P 500 -> dana relatif lebih memilih pasar AS/DM
+
+  [Konteks siklus] Yield Curve US10Y-3M: +0.08% -> Normal (landai positif)
+
+Skor sentimen: +1
+Kesimpulan: Risk-on ringan: sedikit lebih banyak sinyal mendukung aset berisiko, tapi belum dominan penuh.
+
+Catatan: ini sintesis rule-based dari data harga historis, BUKAN rekomendasi investasi atau nasihat keuangan berlisensi. Selalu cross-check dengan analisis lain dan sesuaikan profil risiko Anda.
+
+BERITA TERBARU (30 headline masuk):
+  * Harga Emas Antam Bersinar ke Rp2,519 Juta per Gram Hari Ini [CNN Indonesia - Ekonomi]
+  * Bank Jatim Raih Platinum Rating ASRRAT 2026 [CNN Indonesia - Ekonomi]
+  * Rupiah Lesu ke Level Rp18.361 per Dolar AS Awali Pekan Ini [CNN Indonesia - Ekonomi]
+  * Ekonomi Kreatif Jadi Andalan Baru, 63 Persen dari Gen Z dan Milenial [CNN Indonesia - Ekonomi]
+  * SAP Siap PHK 10 Ribu Karyawan Imbas Efisiensi AI [CNN Indonesia - Ekonomi]
+
+(Ringkasan otomatis dari Yahoo Finance & RSS feed)
