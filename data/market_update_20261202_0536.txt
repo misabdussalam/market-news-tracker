@@ -1,0 +1,51 @@
+MARKET UPDATE - 02 December 2026, 05:36 WIB
+
+USD/IDR: 18395 (+0.80%)
+
+DETAIL IHSG vs KAWASAN ASIA:
+  IHSG: 5462.99 (-0.24%)
+  vs Nikkei 225 (Jepang): +0.59% (selisih -0.83 poin %)
+  vs Hang Seng (Hong Kong): -0.82% (selisih +0.58 poin %)
+  vs Shanghai Composite (China): +0.53% (selisih -0.77 poin %)
+  vs Straits Times (Singapura): -0.33% (selisih +0.09 poin %)
+  Kesimpulan: IHSG unggul dari: Hang Seng (Hong Kong), Straits Times (Singapura); tertinggal dari: Nikkei 225 (Jepang), Shanghai Composite (China).
+
+TOP GAINERS (semua kategori):
+  + Barito Renewables Energy (BREN) [Saham - Prajogo Pangestu]: +4.32%
+  + US 10Y Treasury Yield [Obligasi/Yield]: +2.66%
+  + US 30Y Treasury Yield [Obligasi/Yield]: +2.15%
+  + Copper Futures (Dr. Copper) [Komoditas]: +2.13%
+  + Chandra Asri Petrochemical (TPIA) [Saham - Prajogo Pangestu]: +1.47%
+
+TOP LOSERS (semua kategori):
+  - VIX - Index Volatilitas [Volatilitas]: -12.30%
+  - Rukun Raharja (RAJA) [Saham - Happy Hapsoro]: -2.91%
+  - Raharja Energi Cepu (RATU) [Saham - Happy Hapsoro]: -2.61%
+  - Minyak Brent [Komoditas]: -2.39%
+  - TLT - US Treasury 20Y+ ETF [Obligasi/Yield]: -2.00%
+
+FOLLOW THE MONEY - ANALISIS ARUS DANA:
+  - DXY turun -0.04% -> dolar melemah, biasanya dukung aset berisiko & komoditas (risk-on)
+  - Yield US10Y naik +2.66% -> ekspektasi suku bunga/inflasi tinggi, tekan saham & emas (risk-off)
+  - VIX turun -12.30% -> kecemasan pasar mereda (risk-on)
+  - HYG (obligasi high yield) turun -0.50% -> spread kredit melebar, investor menghindari risiko (risk-off)
+  - Tembaga (Dr. Copper) naik +2.13% -> ekspektasi permintaan industri/pertumbuhan global menguat (risk-on)
+  - USD/JPY naik +0.68% (Yen melemah) -> carry trade aktif, nafsu risiko tinggi (risk-on)
+  - Emas +0.19% & BTC +0.75% bergerak searah -> sinyal campuran, tidak dominan satu arah
+  - IHSG tertinggal -1.05 poin % dari S&P 500 -> dana relatif lebih memilih pasar AS/DM
+
+  [Konteks siklus] Yield Curve US10Y-3M: +0.08% -> Normal (landai positif)
+
+Skor sentimen: +1
+Kesimpulan: Risk-on ringan: sedikit lebih banyak sinyal mendukung aset berisiko, tapi belum dominan penuh.
+
+Catatan: ini sintesis rule-based dari data harga historis, BUKAN rekomendasi investasi atau nasihat keuangan berlisensi. Selalu cross-check dengan analisis lain dan sesuaikan profil risiko Anda.
+
+BERITA TERBARU (30 headline masuk):
+  * Prabowo Ingin RI Tak Lagi Impor Gula dan Bawang Putih dalam 3 Tahun [CNN Indonesia - Ekonomi]
+  * Prabowo Sebut Dunia Kaget RI Tak Lagi Impor Beras dan Kini Ekspor [CNN Indonesia - Ekonomi]
+  * BGN Tangerang Respons Kabar Dapur MBG yang Mangkrak [CNN Indonesia - Ekonomi]
+  * Kekayaan Warren Buffett Rp2.899 T saat Meninggal di usia 96 Tahun [CNN Indonesia - Ekonomi]
+  * Perkuat Peran RI dalam Ekonomi Global, BRI Dukung New Asia Forum 2026 [CNN Indonesia - Ekonomi]
+
+(Ringkasan otomatis dari Yahoo Finance & RSS feed)
