@@ -1,0 +1,51 @@
+MARKET UPDATE - 03 December 2026, 21:13 WIB
+
+USD/IDR: 18431 (+3.24%)
+
+DETAIL IHSG vs KAWASAN ASIA:
+  IHSG: 5434.58 (-0.76%)
+  vs Nikkei 225 (Jepang): +0.46% (selisih -1.22 poin %)
+  vs Hang Seng (Hong Kong): -0.60% (selisih -0.16 poin %)
+  vs Shanghai Composite (China): +nan% (selisih +nan poin %)
+  vs Straits Times (Singapura): -0.52% (selisih -0.24 poin %)
+  Kesimpulan: IHSG tertinggal dari SELURUH indeks kawasan Asia yang dipantau -> kekuatan relatif rendah.
+
+TOP GAINERS (semua kategori):
+  + USD/IDR [Forex]: +3.24%
+  + Emas (XAU/USD) [Komoditas]: +2.42%
+  + Copper Futures (Dr. Copper) [Komoditas]: +1.79%
+  + EEM - Emerging Markets ETF [Indeks Saham - Global]: +0.97%
+  + Nikkei 225 (Jepang) [Indeks Saham - Global]: +0.46%
+
+TOP LOSERS (semua kategori):
+  - Rukun Raharja (RAJA) [Saham - Happy Hapsoro]: +nan%
+  - Raharja Energi Cepu (RATU) [Saham - Happy Hapsoro]: +nan%
+  - Bukit Uluwatu Villa (BUVA) [Saham - Happy Hapsoro]: +nan%
+  - Sanurhasta Mitra (MINA) [Saham - Happy Hapsoro]: +nan%
+  - Segi Investindo (SINI) [Saham - Happy Hapsoro]: +nan%
+
+FOLLOW THE MONEY - ANALISIS ARUS DANA:
+  - DXY naik +0.21% -> dolar menguat, biasanya tekan aset berisiko & komoditas (risk-off)
+  - Yield US10Y turun -0.00% -> ekspektasi suku bunga melunak, biasanya dukung saham & emas (risk-on)
+  - VIX naik +0.33% -> kecemasan pasar meningkat (risk-off)
+  - HYG (obligasi high yield) naik +0.01% -> spread kredit menyempit, nafsu risiko investor meningkat (risk-on)
+  - Tembaga (Dr. Copper) naik +1.79% -> ekspektasi permintaan industri/pertumbuhan global menguat (risk-on)
+  - USD/JPY naik +0.09% (Yen melemah) -> carry trade aktif, nafsu risiko tinggi (risk-on)
+  - Emas naik (+2.42%) sementara BTC turun (-11.63%) -> pola klasik 'flight to safety' (risk-off)
+  - IHSG tertinggal -0.82 poin % dari S&P 500 -> dana relatif lebih memilih pasar AS/DM
+
+  [Konteks siklus] Yield Curve US10Y-3M: +0.09% -> Normal (landai positif)
+
+Skor sentimen: +0
+Kesimpulan: CAMPURAN/tidak searah: sinyal-sinyal di atas berimbang. Pasar kemungkinan dalam fase konsolidasi/wait-and-see.
+
+Catatan: ini sintesis rule-based dari data harga historis, BUKAN rekomendasi investasi atau nasihat keuangan berlisensi. Selalu cross-check dengan analisis lain dan sesuaikan profil risiko Anda.
+
+BERITA TERBARU (45 headline masuk):
+  * 14 Bidang Tanah Seluas 17.000 Meter Persegi Dihibahkan ke Daerah [Detik Finance]
+  * Proyek PLTS 100 GW Butuh Rp 1.619 T, PLN Jaring Investor [Detik Finance]
+  * Zulhas Hadiri New Asia Forum 2026 di Bali [Detik Finance]
+  * Bos Danantara Tak Mau Buru-buru Dorong BUMN IPO, Begini Rencananya [Detik Finance]
+  * Melihat Sumur Minyak Peninggalan Belanda yang Masih Berproduksi di Blora [Detik Finance]
+
+(Ringkasan otomatis dari Yahoo Finance & RSS feed)
