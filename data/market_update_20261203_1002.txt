@@ -1,0 +1,51 @@
+MARKET UPDATE - 03 December 2026, 10:02 WIB
+
+USD/IDR: 18410 (+3.12%)
+
+DETAIL IHSG vs KAWASAN ASIA:
+  IHSG: 5413.14 (-0.39%)
+  vs Nikkei 225 (Jepang): +1.61% (selisih -2.00 poin %)
+  vs Hang Seng (Hong Kong): -0.56% (selisih +0.17 poin %)
+  vs Shanghai Composite (China): -0.10% (selisih -0.29 poin %)
+  vs Straits Times (Singapura): +0.85% (selisih -1.24 poin %)
+  Kesimpulan: IHSG unggul dari: Hang Seng (Hong Kong); tertinggal dari: Nikkei 225 (Jepang), Shanghai Composite (China), Straits Times (Singapura).
+
+TOP GAINERS (semua kategori):
+  + VIX - Index Volatilitas [Volatilitas]: +5.22%
+  + Chandra Asri Petrochemical (TPIA) [Saham - Prajogo Pangestu]: +3.26%
+  + USD/IDR [Forex]: +3.12%
+  + Barito Pacific (BRPT) [Saham - Prajogo Pangestu]: +2.01%
+  + Nikkei 225 (Jepang) [Indeks Saham - Global]: +1.61%
+
+TOP LOSERS (semua kategori):
+  - Bitcoin/USD [Kripto]: -9.89%
+  - Barito Renewables Energy (BREN) [Saham - Prajogo Pangestu]: -4.44%
+  - Minyak Brent [Komoditas]: -4.01%
+  - Minyak WTI [Komoditas]: -1.02%
+  - Petrosea (PTRO) [Saham - Prajogo Pangestu]: -0.80%
+
+FOLLOW THE MONEY - ANALISIS ARUS DANA:
+  - DXY naik +0.10% -> dolar menguat, biasanya tekan aset berisiko & komoditas (risk-off)
+  - Yield US10Y naik +0.44% -> ekspektasi suku bunga/inflasi tinggi, tekan saham & emas (risk-off)
+  - VIX naik +5.22% -> kecemasan pasar meningkat (risk-off)
+  - HYG (obligasi high yield) naik +0.12% -> spread kredit menyempit, nafsu risiko investor meningkat (risk-on)
+  - Tembaga (Dr. Copper) naik +1.16% -> ekspektasi permintaan industri/pertumbuhan global menguat (risk-on)
+  - USD/JPY turun -0.28% (Yen menguat) -> unwind carry trade, biasanya dibarengi aksi jual aset berisiko (risk-off)
+  - Emas naik (+0.71%) sementara BTC turun (-9.89%) -> pola klasik 'flight to safety' (risk-off)
+  - IHSG tertinggal -0.35 poin % dari S&P 500 -> dana relatif lebih memilih pasar AS/DM
+
+  [Konteks siklus] Yield Curve US10Y-3M: +0.09% -> Normal (landai positif)
+
+Skor sentimen: -4
+Kesimpulan: RISK-OFF kuat: mayoritas sinyal makro condong ke aset aman (USD, US Treasury, emas). Aset berisiko (saham, kripto) cenderung tertekan.
+
+Catatan: ini sintesis rule-based dari data harga historis, BUKAN rekomendasi investasi atau nasihat keuangan berlisensi. Selalu cross-check dengan analisis lain dan sesuaikan profil risiko Anda.
+
+BERITA TERBARU (45 headline masuk):
+  * MSCI-S&amp;P DJI Coret Saham HSC RI, Bos Bursa Buka Suara [Detik Finance]
+  * KAI Tambah Perjalanan KRL Bogor Line &amp; Rangkaian Gerbong Cikarang Mulai Besok [Detik Finance]
+  * Perkuat Posisi RI dalam Ekonomi Global, BRI Dukung New Asia Forum 2026 [Detik Finance]
+  * Bakom Ungkap Perintah Prabowo Reformasi Pasar Modal Sejak Januari [Detik Finance]
+  * Ada KNMP, Prabowo Sebut Pendapatan Nelayan Naik hingga 70% [Detik Finance]
+
+(Ringkasan otomatis dari Yahoo Finance & RSS feed)

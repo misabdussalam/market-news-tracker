@@ -1,51 +1,51 @@
-MARKET UPDATE - 02 December 2026, 17:04 WIB
+MARKET UPDATE - 03 December 2026, 10:02 WIB
 
-USD/IDR: 18300 (+0.28%)
+USD/IDR: 18410 (+3.12%)
 
 DETAIL IHSG vs KAWASAN ASIA:
-  IHSG: 5476.18 (+1.52%)
-  vs Nikkei 225 (Jepang): +0.47% (selisih +1.05 poin %)
-  vs Hang Seng (Hong Kong): -0.44% (selisih +1.96 poin %)
-  vs Shanghai Composite (China): +nan% (selisih +nan poin %)
-  vs Straits Times (Singapura): +0.20% (selisih +1.32 poin %)
-  Kesimpulan: IHSG unggul dari: Nikkei 225 (Jepang), Hang Seng (Hong Kong), Straits Times (Singapura); tertinggal dari: Shanghai Composite (China).
+  IHSG: 5413.14 (-0.39%)
+  vs Nikkei 225 (Jepang): +1.61% (selisih -2.00 poin %)
+  vs Hang Seng (Hong Kong): -0.56% (selisih +0.17 poin %)
+  vs Shanghai Composite (China): -0.10% (selisih -0.29 poin %)
+  vs Straits Times (Singapura): +0.85% (selisih -1.24 poin %)
+  Kesimpulan: IHSG unggul dari: Hang Seng (Hong Kong); tertinggal dari: Nikkei 225 (Jepang), Shanghai Composite (China), Straits Times (Singapura).
 
 TOP GAINERS (semua kategori):
-  + Copper Futures (Dr. Copper) [Komoditas]: +2.69%
-  + IHSG (Composite) [Indeks Saham - Indonesia]: +1.52%
-  + FTSE 100 (Inggris) [Indeks Saham - Global]: +1.29%
-  + Emas (XAU/USD) [Komoditas]: +1.21%
-  + DAX (Jerman) [Indeks Saham - Global]: +0.95%
+  + VIX - Index Volatilitas [Volatilitas]: +5.22%
+  + Chandra Asri Petrochemical (TPIA) [Saham - Prajogo Pangestu]: +3.26%
+  + USD/IDR [Forex]: +3.12%
+  + Barito Pacific (BRPT) [Saham - Prajogo Pangestu]: +2.01%
+  + Nikkei 225 (Jepang) [Indeks Saham - Global]: +1.61%
 
 TOP LOSERS (semua kategori):
-  - Rukun Raharja (RAJA) [Saham - Happy Hapsoro]: +nan%
-  - Raharja Energi Cepu (RATU) [Saham - Happy Hapsoro]: +nan%
-  - Bukit Uluwatu Villa (BUVA) [Saham - Happy Hapsoro]: +nan%
-  - Sanurhasta Mitra (MINA) [Saham - Happy Hapsoro]: +nan%
-  - Segi Investindo (SINI) [Saham - Happy Hapsoro]: +nan%
+  - Bitcoin/USD [Kripto]: -9.89%
+  - Barito Renewables Energy (BREN) [Saham - Prajogo Pangestu]: -4.44%
+  - Minyak Brent [Komoditas]: -4.01%
+  - Minyak WTI [Komoditas]: -1.02%
+  - Petrosea (PTRO) [Saham - Prajogo Pangestu]: -0.80%
 
 FOLLOW THE MONEY - ANALISIS ARUS DANA:
-  - DXY naik +0.15% -> dolar menguat, biasanya tekan aset berisiko & komoditas (risk-off)
-  - Yield US10Y naik +0.36% -> ekspektasi suku bunga/inflasi tinggi, tekan saham & emas (risk-off)
-  - VIX turun -2.65% -> kecemasan pasar mereda (risk-on)
+  - DXY naik +0.10% -> dolar menguat, biasanya tekan aset berisiko & komoditas (risk-off)
+  - Yield US10Y naik +0.44% -> ekspektasi suku bunga/inflasi tinggi, tekan saham & emas (risk-off)
+  - VIX naik +5.22% -> kecemasan pasar meningkat (risk-off)
   - HYG (obligasi high yield) naik +0.12% -> spread kredit menyempit, nafsu risiko investor meningkat (risk-on)
-  - Tembaga (Dr. Copper) naik +2.69% -> ekspektasi permintaan industri/pertumbuhan global menguat (risk-on)
-  - USD/JPY naik +0.84% (Yen melemah) -> carry trade aktif, nafsu risiko tinggi (risk-on)
-  - Emas naik (+1.21%) sementara BTC turun (-0.11%) -> pola klasik 'flight to safety' (risk-off)
-  - IHSG unggul +1.56 poin % dari S&P 500 -> indikasi rotasi dana ke pasar Indonesia/EM
+  - Tembaga (Dr. Copper) naik +1.16% -> ekspektasi permintaan industri/pertumbuhan global menguat (risk-on)
+  - USD/JPY turun -0.28% (Yen menguat) -> unwind carry trade, biasanya dibarengi aksi jual aset berisiko (risk-off)
+  - Emas naik (+0.71%) sementara BTC turun (-9.89%) -> pola klasik 'flight to safety' (risk-off)
+  - IHSG tertinggal -0.35 poin % dari S&P 500 -> dana relatif lebih memilih pasar AS/DM
 
   [Konteks siklus] Yield Curve US10Y-3M: +0.09% -> Normal (landai positif)
 
-Skor sentimen: +2
-Kesimpulan: Risk-on ringan: sedikit lebih banyak sinyal mendukung aset berisiko, tapi belum dominan penuh.
+Skor sentimen: -4
+Kesimpulan: RISK-OFF kuat: mayoritas sinyal makro condong ke aset aman (USD, US Treasury, emas). Aset berisiko (saham, kripto) cenderung tertekan.
 
 Catatan: ini sintesis rule-based dari data harga historis, BUKAN rekomendasi investasi atau nasihat keuangan berlisensi. Selalu cross-check dengan analisis lain dan sesuaikan profil risiko Anda.
 
 BERITA TERBARU (45 headline masuk):
-  * Indonesia Bisa Setop Impor Bensin, tapi Ada Syaratnya [Detik Finance]
-  * Rp 970 M Duit Penipuan Diblokir, Ini 5 Modus yang Sering Dipakai [Detik Finance]
-  * KKP Segel Reklamasi di Pesisir Tegal [Detik Finance]
-  * 23 Perusahaan Gadai Ditutup! [Detik Finance]
-  * Berawal Nonton TV, Ini Cerita UMKM Pasaman Barat Rintis Bisnis Telur Asin [Detik Finance]
+  * MSCI-S&amp;P DJI Coret Saham HSC RI, Bos Bursa Buka Suara [Detik Finance]
+  * KAI Tambah Perjalanan KRL Bogor Line &amp; Rangkaian Gerbong Cikarang Mulai Besok [Detik Finance]
+  * Perkuat Posisi RI dalam Ekonomi Global, BRI Dukung New Asia Forum 2026 [Detik Finance]
+  * Bakom Ungkap Perintah Prabowo Reformasi Pasar Modal Sejak Januari [Detik Finance]
+  * Ada KNMP, Prabowo Sebut Pendapatan Nelayan Naik hingga 70% [Detik Finance]
 
 (Ringkasan otomatis dari Yahoo Finance & RSS feed)
