@@ -1,0 +1,51 @@
+MARKET UPDATE - 04 December 2026, 10:50 WIB
+
+USD/IDR: 18400 (+0.02%)
+
+DETAIL IHSG vs KAWASAN ASIA:
+  IHSG: 5410.69 (-0.05%)
+  vs Nikkei 225 (Jepang): -2.70% (selisih +2.65 poin %)
+  vs Hang Seng (Hong Kong): -1.17% (selisih +1.12 poin %)
+  vs Shanghai Composite (China): -1.24% (selisih +1.19 poin %)
+  vs Straits Times (Singapura): -0.13% (selisih +0.08 poin %)
+  Kesimpulan: IHSG mengungguli SELURUH indeks kawasan Asia yang dipantau -> kekuatan relatif tinggi.
+
+TOP GAINERS (semua kategori):
+  + VIX - Index Volatilitas [Volatilitas]: +10.73%
+  + Raharja Energi Cepu (RATU) [Saham - Happy Hapsoro]: +3.20%
+  + Barito Renewables Energy (BREN) [Saham - Prajogo Pangestu]: +2.86%
+  + Bukit Uluwatu Villa (BUVA) [Saham - Happy Hapsoro]: +1.92%
+  + EEM - Emerging Markets ETF [Indeks Saham - Global]: +0.98%
+
+TOP LOSERS (semua kategori):
+  - Emas (XAU/USD) [Komoditas]: -2.76%
+  - Bitcoin/USD [Kripto]: -2.72%
+  - Nikkei 225 (Jepang) [Indeks Saham - Global]: -2.70%
+  - Barito Pacific (BRPT) [Saham - Prajogo Pangestu]: -2.63%
+  - Minyak Brent [Komoditas]: -2.38%
+
+FOLLOW THE MONEY - ANALISIS ARUS DANA:
+  - DXY naik +0.21% -> dolar menguat, biasanya tekan aset berisiko & komoditas (risk-off)
+  - Yield US10Y turun +0.00% -> ekspektasi suku bunga melunak, biasanya dukung saham & emas (risk-on)
+  - VIX naik +10.73% -> kecemasan pasar meningkat (risk-off)
+  - HYG (obligasi high yield) turun +0.00% -> spread kredit melebar, investor menghindari risiko (risk-off)
+  - Tembaga (Dr. Copper) turun -0.69% -> ekspektasi pertumbuhan global melemah (risk-off)
+  - USD/JPY naik +0.32% (Yen melemah) -> carry trade aktif, nafsu risiko tinggi (risk-on)
+  - Emas -2.76% & BTC -2.72% bergerak searah -> sinyal campuran, tidak dominan satu arah
+  - IHSG tertinggal -0.11 poin % dari S&P 500 -> dana relatif lebih memilih pasar AS/DM
+
+  [Konteks siklus] Yield Curve US10Y-3M: +0.09% -> Normal (landai positif)
+
+Skor sentimen: -3
+Kesimpulan: RISK-OFF kuat: mayoritas sinyal makro condong ke aset aman (USD, US Treasury, emas). Aset berisiko (saham, kripto) cenderung tertekan.
+
+Catatan: ini sintesis rule-based dari data harga historis, BUKAN rekomendasi investasi atau nasihat keuangan berlisensi. Selalu cross-check dengan analisis lain dan sesuaikan profil risiko Anda.
+
+BERITA TERBARU (45 headline masuk):
+  * Rencana Banyak, Keuangan Tetap Terkendali dengan bluExtraCash [Detik Finance]
+  * MNC Bank Batasi Tarik Tunai &amp; Transfer Rp 2 Juta/Hari [Detik Finance]
+  * Dukung Agenda Strategis, BRI Dorong Transisi Energi-Penguatan Komoditas [Detik Finance]
+  * Produsen Tahu-Tempe Mau Mogok Imbas Kedelai Mahal, Mendag Buka Suara [Detik Finance]
+  * 23.000 Wajib Pajak Manfaatkan Program Hapus Sanksi, Rp 1,4 T Masuk Kas Negara [Detik Finance]
+
+(Ringkasan otomatis dari Yahoo Finance & RSS feed)
