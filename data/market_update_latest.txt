@@ -1,51 +1,51 @@
-MARKET UPDATE - 04 December 2026, 16:46 WIB
+MARKET UPDATE - 07 December 2026, 02:55 WIB
 
-USD/IDR: 18415 (+0.10%)
+USD/IDR: 18415 (+2.19%)
 
 DETAIL IHSG vs KAWASAN ASIA:
-  IHSG: 5410.69 (-0.05%)
-  vs Nikkei 225 (Jepang): +1.61% (selisih -1.66 poin %)
-  vs Hang Seng (Hong Kong): -0.56% (selisih +0.51 poin %)
-  vs Shanghai Composite (China): +nan% (selisih +nan poin %)
-  vs Straits Times (Singapura): +0.85% (selisih -0.90 poin %)
-  Kesimpulan: IHSG unggul dari: Hang Seng (Hong Kong); tertinggal dari: Nikkei 225 (Jepang), Shanghai Composite (China), Straits Times (Singapura).
+  IHSG: 5380.26 (-0.56%)
+  vs Nikkei 225 (Jepang): -0.04% (selisih -0.52 poin %)
+  vs Hang Seng (Hong Kong): +0.17% (selisih -0.73 poin %)
+  vs Shanghai Composite (China): -0.22% (selisih -0.34 poin %)
+  vs Straits Times (Singapura): -0.97% (selisih +0.41 poin %)
+  Kesimpulan: IHSG unggul dari: Straits Times (Singapura); tertinggal dari: Nikkei 225 (Jepang), Hang Seng (Hong Kong), Shanghai Composite (China).
 
 TOP GAINERS (semua kategori):
-  + VIX - Index Volatilitas [Volatilitas]: +10.18%
-  + Raharja Energi Cepu (RATU) [Saham - Happy Hapsoro]: +3.20%
-  + Barito Renewables Energy (BREN) [Saham - Prajogo Pangestu]: +2.86%
-  + Bukit Uluwatu Villa (BUVA) [Saham - Happy Hapsoro]: +1.92%
-  + Nikkei 225 (Jepang) [Indeks Saham - Global]: +1.61%
+  + VIX - Index Volatilitas [Volatilitas]: +17.39%
+  + Bitcoin/USD [Kripto]: +9.53%
+  + USD/IDR [Forex]: +2.19%
+  + Minyak Brent [Komoditas]: +1.36%
+  + Minyak WTI [Komoditas]: +1.20%
 
 TOP LOSERS (semua kategori):
-  - Bitcoin/USD [Kripto]: -4.17%
-  - Barito Pacific (BRPT) [Saham - Prajogo Pangestu]: -2.63%
-  - EEM - Emerging Markets ETF [Indeks Saham - Global]: -2.25%
-  - Petrindo Jaya Kreasi (CUAN) [Saham - Prajogo Pangestu]: -2.05%
-  - Shanghai Composite (China) [Indeks Saham - Global]: +nan%
+  - Barito Pacific (BRPT) [Saham - Prajogo Pangestu]: -4.05%
+  - Barito Renewables Energy (BREN) [Saham - Prajogo Pangestu]: -3.12%
+  - Chandra Asri Petrochemical (TPIA) [Saham - Prajogo Pangestu]: -2.86%
+  - Petrindo Jaya Kreasi (CUAN) [Saham - Prajogo Pangestu]: -2.62%
+  - Chandra Daya Investasi (CDIA) [Saham - Prajogo Pangestu]: -2.56%
 
 FOLLOW THE MONEY - ANALISIS ARUS DANA:
-  - DXY turun -0.18% -> dolar melemah, biasanya dukung aset berisiko & komoditas (risk-on)
-  - Yield US10Y turun -1.42% -> ekspektasi suku bunga melunak, biasanya dukung saham & emas (risk-on)
-  - VIX naik +10.18% -> kecemasan pasar meningkat (risk-off)
-  - HYG (obligasi high yield) naik +0.13% -> spread kredit menyempit, nafsu risiko investor meningkat (risk-on)
-  - Tembaga (Dr. Copper) naik +0.54% -> ekspektasi permintaan industri/pertumbuhan global menguat (risk-on)
-  - USD/JPY turun +0.00% (Yen menguat) -> unwind carry trade, biasanya dibarengi aksi jual aset berisiko (risk-off)
-  - Emas naik (+0.12%) sementara BTC turun (-4.17%) -> pola klasik 'flight to safety' (risk-off)
-  - IHSG unggul +1.05 poin % dari S&P 500 -> indikasi rotasi dana ke pasar Indonesia/EM
+  - DXY naik +0.13% -> dolar menguat, biasanya tekan aset berisiko & komoditas (risk-off)
+  - Yield US10Y turun -1.06% -> ekspektasi suku bunga melunak, biasanya dukung saham & emas (risk-on)
+  - VIX naik +17.39% -> kecemasan pasar meningkat (risk-off)
+  - HYG (obligasi high yield) naik +0.03% -> spread kredit menyempit, nafsu risiko investor meningkat (risk-on)
+  - Tembaga (Dr. Copper) naik +0.34% -> ekspektasi permintaan industri/pertumbuhan global menguat (risk-on)
+  - USD/JPY naik +0.01% (Yen melemah) -> carry trade aktif, nafsu risiko tinggi (risk-on)
+  - Emas +0.27% & BTC +9.53% bergerak searah -> sinyal campuran, tidak dominan satu arah
+  - IHSG unggul +0.91 poin % dari S&P 500 -> indikasi rotasi dana ke pasar Indonesia/EM
 
   [Konteks siklus] Yield Curve US10Y-3M: +0.08% -> Normal (landai positif)
 
-Skor sentimen: +2
-Kesimpulan: Risk-on ringan: sedikit lebih banyak sinyal mendukung aset berisiko, tapi belum dominan penuh.
+Skor sentimen: +3
+Kesimpulan: RISK-ON kuat: mayoritas sinyal makro condong ke aset berisiko (saham, kripto, komoditas industri). Aset aman (emas, obligasi, USD) relatif kurang diminati saat ini.
 
 Catatan: ini sintesis rule-based dari data harga historis, BUKAN rekomendasi investasi atau nasihat keuangan berlisensi. Selalu cross-check dengan analisis lain dan sesuaikan profil risiko Anda.
 
 BERITA TERBARU (45 headline masuk):
-  * RI Masih Impor Kedelai dari AS hingga Brasil, Begini Cara Setopnya [Detik Finance]
-  * Hashim Ungkap 1.000 Kapal Ikan dari Inggris Bakal Masuk RI [Detik Finance]
-  * Modus Bobol Kredit Bank Rp 17,73 Miliar Terbongkar, Eks Dirut Tersangka [Detik Finance]
-  * Chandra Asri Group Guyur Investasi hingga US$ 600 Juta di RI Tahun Depan [Detik Finance]
-  * Tingkatkan Kualitas Ekspor, Shopee Ajak 10 Penjual Studi Banding ke Malaysia [Detik Finance]
+  * Dilema Pekerja Jakarta: UMP 2027 Naik Takut PHK, Tak Naik Leher Tercekik [Detik Finance]
+  * Dolar AS Masih Betah di Rp 18.400 [Detik Finance]
+  * Harga Emas Antam Naik Lagi! [Detik Finance]
+  * Awal Pekan, IHSG Kurang Darah [Detik Finance]
+  * Qatar Babak Belur Gegara Selat Hormuz [Detik Finance]
 
 (Ringkasan otomatis dari Yahoo Finance & RSS feed)
