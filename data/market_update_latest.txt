@@ -1,51 +1,51 @@
-MARKET UPDATE - 07 December 2026, 02:55 WIB
+MARKET UPDATE - 07 December 2026, 21:37 WIB
 
-USD/IDR: 18415 (+2.19%)
+USD/IDR: 18380 (+2.00%)
 
 DETAIL IHSG vs KAWASAN ASIA:
-  IHSG: 5380.26 (-0.56%)
-  vs Nikkei 225 (Jepang): -0.04% (selisih -0.52 poin %)
-  vs Hang Seng (Hong Kong): +0.17% (selisih -0.73 poin %)
-  vs Shanghai Composite (China): -0.22% (selisih -0.34 poin %)
-  vs Straits Times (Singapura): -0.97% (selisih +0.41 poin %)
-  Kesimpulan: IHSG unggul dari: Straits Times (Singapura); tertinggal dari: Nikkei 225 (Jepang), Hang Seng (Hong Kong), Shanghai Composite (China).
+  IHSG: 5410.69 (-0.05%)
+  vs Nikkei 225 (Jepang): -2.70% (selisih +2.65 poin %)
+  vs Hang Seng (Hong Kong): -1.17% (selisih +1.12 poin %)
+  vs Shanghai Composite (China): +nan% (selisih +nan poin %)
+  vs Straits Times (Singapura): -0.13% (selisih +0.08 poin %)
+  Kesimpulan: IHSG unggul dari: Nikkei 225 (Jepang), Hang Seng (Hong Kong), Straits Times (Singapura); tertinggal dari: Shanghai Composite (China).
 
 TOP GAINERS (semua kategori):
-  + VIX - Index Volatilitas [Volatilitas]: +17.39%
-  + Bitcoin/USD [Kripto]: +9.53%
-  + USD/IDR [Forex]: +2.19%
-  + Minyak Brent [Komoditas]: +1.36%
-  + Minyak WTI [Komoditas]: +1.20%
+  + VIX - Index Volatilitas [Volatilitas]: +7.34%
+  + Bitcoin/USD [Kripto]: +2.46%
+  + USD/IDR [Forex]: +2.00%
+  + Emas (XAU/USD) [Komoditas]: +0.53%
+  + US 3M T-Bill Yield [Obligasi/Yield]: +0.33%
 
 TOP LOSERS (semua kategori):
-  - Barito Pacific (BRPT) [Saham - Prajogo Pangestu]: -4.05%
-  - Barito Renewables Energy (BREN) [Saham - Prajogo Pangestu]: -3.12%
-  - Chandra Asri Petrochemical (TPIA) [Saham - Prajogo Pangestu]: -2.86%
-  - Petrindo Jaya Kreasi (CUAN) [Saham - Prajogo Pangestu]: -2.62%
-  - Chandra Daya Investasi (CDIA) [Saham - Prajogo Pangestu]: -2.56%
+  - Rukun Raharja (RAJA) [Saham - Happy Hapsoro]: +nan%
+  - Raharja Energi Cepu (RATU) [Saham - Happy Hapsoro]: +nan%
+  - Bukit Uluwatu Villa (BUVA) [Saham - Happy Hapsoro]: +nan%
+  - Sanurhasta Mitra (MINA) [Saham - Happy Hapsoro]: +nan%
+  - Segi Investindo (SINI) [Saham - Happy Hapsoro]: +nan%
 
 FOLLOW THE MONEY - ANALISIS ARUS DANA:
-  - DXY naik +0.13% -> dolar menguat, biasanya tekan aset berisiko & komoditas (risk-off)
-  - Yield US10Y turun -1.06% -> ekspektasi suku bunga melunak, biasanya dukung saham & emas (risk-on)
-  - VIX naik +17.39% -> kecemasan pasar meningkat (risk-off)
-  - HYG (obligasi high yield) naik +0.03% -> spread kredit menyempit, nafsu risiko investor meningkat (risk-on)
-  - Tembaga (Dr. Copper) naik +0.34% -> ekspektasi permintaan industri/pertumbuhan global menguat (risk-on)
-  - USD/JPY naik +0.01% (Yen melemah) -> carry trade aktif, nafsu risiko tinggi (risk-on)
-  - Emas +0.27% & BTC +9.53% bergerak searah -> sinyal campuran, tidak dominan satu arah
-  - IHSG unggul +0.91 poin % dari S&P 500 -> indikasi rotasi dana ke pasar Indonesia/EM
+  - DXY turun -0.22% -> dolar melemah, biasanya dukung aset berisiko & komoditas (risk-on)
+  - Yield US10Y turun -0.36% -> ekspektasi suku bunga melunak, biasanya dukung saham & emas (risk-on)
+  - VIX naik +7.34% -> kecemasan pasar meningkat (risk-off)
+  - HYG (obligasi high yield) turun -0.25% -> spread kredit melebar, investor menghindari risiko (risk-off)
+  - Tembaga (Dr. Copper) turun -0.01% -> ekspektasi pertumbuhan global melemah (risk-off)
+  - USD/JPY turun -0.35% (Yen menguat) -> unwind carry trade, biasanya dibarengi aksi jual aset berisiko (risk-off)
+  - Emas +0.53% & BTC +2.46% bergerak searah -> sinyal campuran, tidak dominan satu arah
+  - IHSG unggul +0.97 poin % dari S&P 500 -> indikasi rotasi dana ke pasar Indonesia/EM
 
   [Konteks siklus] Yield Curve US10Y-3M: +0.08% -> Normal (landai positif)
 
-Skor sentimen: +3
-Kesimpulan: RISK-ON kuat: mayoritas sinyal makro condong ke aset berisiko (saham, kripto, komoditas industri). Aset aman (emas, obligasi, USD) relatif kurang diminati saat ini.
+Skor sentimen: -1
+Kesimpulan: Risk-off ringan: sedikit lebih banyak sinyal mendukung aset aman, tapi belum dominan penuh.
 
 Catatan: ini sintesis rule-based dari data harga historis, BUKAN rekomendasi investasi atau nasihat keuangan berlisensi. Selalu cross-check dengan analisis lain dan sesuaikan profil risiko Anda.
 
 BERITA TERBARU (45 headline masuk):
-  * Dilema Pekerja Jakarta: UMP 2027 Naik Takut PHK, Tak Naik Leher Tercekik [Detik Finance]
-  * Dolar AS Masih Betah di Rp 18.400 [Detik Finance]
-  * Harga Emas Antam Naik Lagi! [Detik Finance]
-  * Awal Pekan, IHSG Kurang Darah [Detik Finance]
-  * Qatar Babak Belur Gegara Selat Hormuz [Detik Finance]
+  * 8 Rangkaian KRL Impor Tiba Mulai Tahun Depan, Ini Bocorannya [Detik Finance]
+  * PNM Perkuat Pemberdayaan Perempuan Lewat Madani Festival di Jambi [Detik Finance]
+  * Musim Paceklik, Nelayan di Ketapang Punya Cara Bikin Harga Ikan Tinggi [Detik Finance]
+  * Laporan Keuangan Danantara dan Pemerintah Bakal Disatukan [Detik Finance]
+  * KAI Disuntik Rp 1,5 Triliun, Rp 500 Miliar Bayar Utang LRT [Detik Finance]
 
 (Ringkasan otomatis dari Yahoo Finance & RSS feed)
