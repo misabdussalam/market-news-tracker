@@ -1,0 +1,51 @@
+MARKET UPDATE - 08 December 2026, 20:09 WIB
+
+USD/IDR: 18311 (-0.37%)
+
+DETAIL IHSG vs KAWASAN ASIA:
+  IHSG: 5358.00 (-0.97%)
+  vs Nikkei 225 (Jepang): -0.54% (selisih -0.43 poin %)
+  vs Hang Seng (Hong Kong): +0.36% (selisih -1.33 poin %)
+  vs Shanghai Composite (China): +nan% (selisih +nan poin %)
+  vs Straits Times (Singapura): -1.32% (selisih +0.35 poin %)
+  Kesimpulan: IHSG unggul dari: Straits Times (Singapura); tertinggal dari: Nikkei 225 (Jepang), Hang Seng (Hong Kong), Shanghai Composite (China).
+
+TOP GAINERS (semua kategori):
+  + Copper Futures (Dr. Copper) [Komoditas]: +2.03%
+  + Nasdaq Composite (AS) [Indeks Saham - Global]: +0.88%
+  + Bitcoin/USD [Kripto]: +0.80%
+  + EEM - Emerging Markets ETF [Indeks Saham - Global]: +0.68%
+  + Dow Jones (AS) [Indeks Saham - Global]: +0.64%
+
+TOP LOSERS (semua kategori):
+  - Rukun Raharja (RAJA) [Saham - Happy Hapsoro]: +nan%
+  - Raharja Energi Cepu (RATU) [Saham - Happy Hapsoro]: +nan%
+  - Bukit Uluwatu Villa (BUVA) [Saham - Happy Hapsoro]: +nan%
+  - Sanurhasta Mitra (MINA) [Saham - Happy Hapsoro]: +nan%
+  - Segi Investindo (SINI) [Saham - Happy Hapsoro]: +nan%
+
+FOLLOW THE MONEY - ANALISIS ARUS DANA:
+  - DXY naik +0.10% -> dolar menguat, biasanya tekan aset berisiko & komoditas (risk-off)
+  - Yield US10Y turun -0.08% -> ekspektasi suku bunga melunak, biasanya dukung saham & emas (risk-on)
+  - VIX turun -6.71% -> kecemasan pasar mereda (risk-on)
+  - HYG (obligasi high yield) naik +0.05% -> spread kredit menyempit, nafsu risiko investor meningkat (risk-on)
+  - Tembaga (Dr. Copper) naik +2.03% -> ekspektasi permintaan industri/pertumbuhan global menguat (risk-on)
+  - USD/JPY naik +0.03% (Yen melemah) -> carry trade aktif, nafsu risiko tinggi (risk-on)
+  - Emas +0.06% & BTC +0.80% bergerak searah -> sinyal campuran, tidak dominan satu arah
+  - IHSG tertinggal -1.51 poin % dari S&P 500 -> dana relatif lebih memilih pasar AS/DM
+
+  [Konteks siklus] Yield Curve US10Y-3M: +0.08% -> Normal (landai positif)
+
+Skor sentimen: +3
+Kesimpulan: RISK-ON kuat: mayoritas sinyal makro condong ke aset berisiko (saham, kripto, komoditas industri). Aset aman (emas, obligasi, USD) relatif kurang diminati saat ini.
+
+Catatan: ini sintesis rule-based dari data harga historis, BUKAN rekomendasi investasi atau nasihat keuangan berlisensi. Selalu cross-check dengan analisis lain dan sesuaikan profil risiko Anda.
+
+BERITA TERBARU (45 headline masuk):
+  * InJourney Bidik Hunian Hotel Tembus 75% Saat Nataru [Detik Finance]
+  * Bansos Beras Dipercepat, Jaga-jaga Produksi Petani Turun [Detik Finance]
+  * OJK Awasi Ketat Perusahaan Pembiayaan, Termasuk soal Modal [Detik Finance]
+  * Begini Proses Pengolahan Sampah Jadi Listrik di PSEL Kota Palembang [Detik Finance]
+  * Groundbreaking 2027, Danantara Ajak Investor Garap Proyek Bait Jemaah [Detik Finance]
+
+(Ringkasan otomatis dari Yahoo Finance & RSS feed)
