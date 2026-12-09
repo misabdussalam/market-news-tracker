@@ -1,0 +1,51 @@
+MARKET UPDATE - 09 December 2026, 06:15 WIB
+
+USD/IDR: 18385 (+0.02%)
+
+DETAIL IHSG vs KAWASAN ASIA:
+  IHSG: 5280.25 (-1.35%)
+  vs Nikkei 225 (Jepang): -1.11% (selisih -0.24 poin %)
+  vs Hang Seng (Hong Kong): -0.53% (selisih -0.82 poin %)
+  vs Shanghai Composite (China): -0.00% (selisih -1.35 poin %)
+  vs Straits Times (Singapura): -0.95% (selisih -0.40 poin %)
+  Kesimpulan: IHSG tertinggal dari SELURUH indeks kawasan Asia yang dipantau -> kekuatan relatif rendah.
+
+TOP GAINERS (semua kategori):
+  + Copper Futures (Dr. Copper) [Komoditas]: +1.87%
+  + Nasdaq Composite (AS) [Indeks Saham - Global]: +0.84%
+  + EEM - Emerging Markets ETF [Indeks Saham - Global]: +0.67%
+  + Dow Jones (AS) [Indeks Saham - Global]: +0.63%
+  + S&P 500 (AS) [Indeks Saham - Global]: +0.48%
+
+TOP LOSERS (semua kategori):
+  - VIX - Index Volatilitas [Volatilitas]: -6.15%
+  - Segi Investindo (SINI) [Saham - Happy Hapsoro]: -5.21%
+  - Rukun Raharja (RAJA) [Saham - Happy Hapsoro]: -5.11%
+  - Barito Pacific (BRPT) [Saham - Prajogo Pangestu]: -5.07%
+  - Bukit Uluwatu Villa (BUVA) [Saham - Happy Hapsoro]: -4.58%
+
+FOLLOW THE MONEY - ANALISIS ARUS DANA:
+  - DXY naik +0.04% -> dolar menguat, biasanya tekan aset berisiko & komoditas (risk-off)
+  - Yield US10Y turun +0.00% -> ekspektasi suku bunga melunak, biasanya dukung saham & emas (risk-on)
+  - VIX turun -6.15% -> kecemasan pasar mereda (risk-on)
+  - HYG (obligasi high yield) naik +0.07% -> spread kredit menyempit, nafsu risiko investor meningkat (risk-on)
+  - Tembaga (Dr. Copper) naik +1.87% -> ekspektasi permintaan industri/pertumbuhan global menguat (risk-on)
+  - USD/JPY naik +0.47% (Yen melemah) -> carry trade aktif, nafsu risiko tinggi (risk-on)
+  - BTC naik (+0.27%) sementara emas turun (-0.42%) -> uang mengejar aset berisiko (risk-on)
+  - IHSG tertinggal -1.83 poin % dari S&P 500 -> dana relatif lebih memilih pasar AS/DM
+
+  [Konteks siklus] Yield Curve US10Y-3M: +0.08% -> Normal (landai positif)
+
+Skor sentimen: +4
+Kesimpulan: RISK-ON kuat: mayoritas sinyal makro condong ke aset berisiko (saham, kripto, komoditas industri). Aset aman (emas, obligasi, USD) relatif kurang diminati saat ini.
+
+Catatan: ini sintesis rule-based dari data harga historis, BUKAN rekomendasi investasi atau nasihat keuangan berlisensi. Selalu cross-check dengan analisis lain dan sesuaikan profil risiko Anda.
+
+BERITA TERBARU (30 headline masuk):
+  * Respons Mendag soal Harga Tahu dan Tempe Dinaikkan Imbas Kedelai Mahal [CNN Indonesia - Ekonomi]
+  * Kemenkop-Pertamina Launching Contoh Sumur Minyak Rakyat Basis Koperasi [CNN Indonesia - Ekonomi]
+  * Digital Realty Bersama Bangun CGK11 Fase 2, Kapasitas Naik Jadi 32 MW [CNN Indonesia - Ekonomi]
+  * BHCF 2026: DPLK BRI Kupas Mental Pekerja dan Tanam Mangrove di Lombok [CNN Indonesia - Ekonomi]
+  * Prabowo: Ekonomi RI Tumbuh di Atas Rata-rata Dunia [CNN Indonesia - Ekonomi]
+
+(Ringkasan otomatis dari Yahoo Finance & RSS feed)
