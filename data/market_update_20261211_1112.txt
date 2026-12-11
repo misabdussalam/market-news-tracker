@@ -1,0 +1,51 @@
+MARKET UPDATE - 11 December 2026, 11:12 WIB
+
+USD/IDR: 18400 (+0.20%)
+
+DETAIL IHSG vs KAWASAN ASIA:
+  IHSG: 5194.49 (-2.22%)
+  vs Nikkei 225 (Jepang): -3.76% (selisih +1.54 poin %)
+  vs Hang Seng (Hong Kong): -0.88% (selisih -1.34 poin %)
+  vs Shanghai Composite (China): -0.65% (selisih -1.57 poin %)
+  vs Straits Times (Singapura): -2.69% (selisih +0.47 poin %)
+  Kesimpulan: IHSG unggul dari: Nikkei 225 (Jepang), Straits Times (Singapura); tertinggal dari: Hang Seng (Hong Kong), Shanghai Composite (China).
+
+TOP GAINERS (semua kategori):
+  + Sanurhasta Mitra (MINA) [Saham - Happy Hapsoro]: +5.63%
+  + Copper Futures (Dr. Copper) [Komoditas]: +0.97%
+  + TLT - US Treasury 20Y+ ETF [Obligasi/Yield]: +0.59%
+  + USD/IDR [Forex]: +0.20%
+  + Emas (XAU/USD) [Komoditas]: +0.17%
+
+TOP LOSERS (semua kategori):
+  - Minyak Brent [Komoditas]: -7.77%
+  - Rukun Raharja (RAJA) [Saham - Happy Hapsoro]: -6.87%
+  - Raharja Energi Cepu (RATU) [Saham - Happy Hapsoro]: -6.39%
+  - Barito Pacific (BRPT) [Saham - Prajogo Pangestu]: -6.20%
+  - Minyak WTI [Komoditas]: -5.87%
+
+FOLLOW THE MONEY - ANALISIS ARUS DANA:
+  - DXY turun -0.57% -> dolar melemah, biasanya dukung aset berisiko & komoditas (risk-on)
+  - Yield US10Y turun -0.16% -> ekspektasi suku bunga melunak, biasanya dukung saham & emas (risk-on)
+  - VIX turun -1.68% -> kecemasan pasar mereda (risk-on)
+  - HYG (obligasi high yield) turun -0.51% -> spread kredit melebar, investor menghindari risiko (risk-off)
+  - Tembaga (Dr. Copper) naik +0.97% -> ekspektasi permintaan industri/pertumbuhan global menguat (risk-on)
+  - USD/JPY naik +0.10% (Yen melemah) -> carry trade aktif, nafsu risiko tinggi (risk-on)
+  - Emas naik (+0.17%) sementara BTC turun (-0.15%) -> pola klasik 'flight to safety' (risk-off)
+  - IHSG unggul +0.69 poin % dari S&P 500 -> indikasi rotasi dana ke pasar Indonesia/EM
+
+  [Konteks siklus] Yield Curve US10Y-3M: +0.07% -> Normal (landai positif)
+
+Skor sentimen: +4
+Kesimpulan: RISK-ON kuat: mayoritas sinyal makro condong ke aset berisiko (saham, kripto, komoditas industri). Aset aman (emas, obligasi, USD) relatif kurang diminati saat ini.
+
+Catatan: ini sintesis rule-based dari data harga historis, BUKAN rekomendasi investasi atau nasihat keuangan berlisensi. Selalu cross-check dengan analisis lain dan sesuaikan profil risiko Anda.
+
+BERITA TERBARU (45 headline masuk):
+  * Sulap Limbah Kelapa Jadi Produk Bernilai, UMKM Subang Tembus Pasar Ekspor [Detik Finance]
+  * Teknologi dan Data Jadi Kunci Pertamina Patra Niaga Jaga Penyaluran Energi [Detik Finance]
+  * Kemenhub Beri Dispensasi untuk 6 Kapal Angkut Warga yang Tinggalkan Papua [Detik Finance]
+  * Akun Kripto RI Tembus 23,69 Juta, Transaksinya Sampai Rp 251 T [Detik Finance]
+  * Kemenhub Uji 1.378 Kapal Jelang Nataru, Ada 1.105 yang Laik Laut [Detik Finance]
+
+(Ringkasan otomatis dari Yahoo Finance & RSS feed)
