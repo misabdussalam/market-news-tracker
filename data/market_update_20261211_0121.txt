@@ -1,0 +1,51 @@
+MARKET UPDATE - 11 December 2026, 01:21 WIB
+
+USD/IDR: 18299 (-0.35%)
+
+DETAIL IHSG vs KAWASAN ASIA:
+  IHSG: 5262.60 (-1.68%)
+  vs Nikkei 225 (Jepang): -2.14% (selisih +0.46 poin %)
+  vs Hang Seng (Hong Kong): -0.49% (selisih -1.19 poin %)
+  vs Shanghai Composite (China): +nan% (selisih +nan poin %)
+  vs Straits Times (Singapura): -1.58% (selisih -0.10 poin %)
+  Kesimpulan: IHSG unggul dari: Nikkei 225 (Jepang); tertinggal dari: Hang Seng (Hong Kong), Shanghai Composite (China), Straits Times (Singapura).
+
+TOP GAINERS (semua kategori):
+  + VIX - Index Volatilitas [Volatilitas]: +26.53%
+  + Barito Renewables Energy (BREN) [Saham - Prajogo Pangestu]: +5.95%
+  + Rukun Raharja (RAJA) [Saham - Happy Hapsoro]: +5.43%
+  + Bukit Uluwatu Villa (BUVA) [Saham - Happy Hapsoro]: +4.86%
+  + Segi Investindo (SINI) [Saham - Happy Hapsoro]: +3.80%
+
+TOP LOSERS (semua kategori):
+  - Bitcoin/USD [Kripto]: -6.02%
+  - Shanghai Composite (China) [Indeks Saham - Global]: +nan%
+  - TLT - US Treasury 20Y+ ETF [Obligasi/Yield]: +nan%
+  - HYG - High Yield Corp Bond ETF [Obligasi/Yield]: +nan%
+  - EEM - Emerging Markets ETF [Indeks Saham - Global]: +nan%
+
+FOLLOW THE MONEY - ANALISIS ARUS DANA:
+  - DXY naik +0.93% -> dolar menguat, biasanya tekan aset berisiko & komoditas (risk-off)
+  - Yield US10Y turun -0.16% -> ekspektasi suku bunga melunak, biasanya dukung saham & emas (risk-on)
+  - VIX naik +26.53% -> kecemasan pasar meningkat (risk-off)
+  - HYG (obligasi high yield) turun +nan% -> spread kredit melebar, investor menghindari risiko (risk-off)
+  - Tembaga (Dr. Copper) turun -1.24% -> ekspektasi pertumbuhan global melemah (risk-off)
+  - USD/JPY naik +0.30% (Yen melemah) -> carry trade aktif, nafsu risiko tinggi (risk-on)
+  - Emas -3.01% & BTC -6.02% bergerak searah -> sinyal campuran, tidak dominan satu arah
+  - IHSG unggul +1.23 poin % dari S&P 500 -> indikasi rotasi dana ke pasar Indonesia/EM
+
+  [Konteks siklus] Yield Curve US10Y-3M: +0.07% -> Normal (landai positif)
+
+Skor sentimen: -1
+Kesimpulan: Risk-off ringan: sedikit lebih banyak sinyal mendukung aset aman, tapi belum dominan penuh.
+
+Catatan: ini sintesis rule-based dari data harga historis, BUKAN rekomendasi investasi atau nasihat keuangan berlisensi. Selalu cross-check dengan analisis lain dan sesuaikan profil risiko Anda.
+
+BERITA TERBARU (30 headline masuk):
+  * Apindo Prediksi Ekonomi RI 2027 Tumbuh di Bawah Target Pemerintah [CNN Indonesia - Ekonomi]
+  * Airlangga Respons Kabar Harga Pertalite Bakal Naik Pada 2027 [CNN Indonesia - Ekonomi]
+  * Mengintip Gaji Wapres yang Kini 'Diperebutkan' Amran dan Sugiono [CNN Indonesia - Ekonomi]
+  * IHSG Diproyeksi Lesu Jelang Akhir Pekan [CNN Indonesia - Ekonomi]
+  * Barantin Kaji Kenaikan Tarif Karantina, Termasuk Kacang-Sawit [CNN Indonesia - Ekonomi]
+
+(Ringkasan otomatis dari Yahoo Finance & RSS feed)
