@@ -1,0 +1,51 @@
+MARKET UPDATE - 14 December 2026, 09:44 WIB
+
+USD/IDR: 18408 (+0.19%)
+
+DETAIL IHSG vs KAWASAN ASIA:
+  IHSG: 5170.50 (-0.46%)
+  vs Nikkei 225 (Jepang): +1.94% (selisih -2.40 poin %)
+  vs Hang Seng (Hong Kong): +0.47% (selisih -0.93 poin %)
+  vs Shanghai Composite (China): +0.10% (selisih -0.56 poin %)
+  vs Straits Times (Singapura): +0.93% (selisih -1.39 poin %)
+  Kesimpulan: IHSG tertinggal dari SELURUH indeks kawasan Asia yang dipantau -> kekuatan relatif rendah.
+
+TOP GAINERS (semua kategori):
+  + Raharja Energi Cepu (RATU) [Saham - Happy Hapsoro]: +7.80%
+  + Sanurhasta Mitra (MINA) [Saham - Happy Hapsoro]: +5.33%
+  + Barito Pacific (BRPT) [Saham - Prajogo Pangestu]: +4.13%
+  + Nikkei 225 (Jepang) [Indeks Saham - Global]: +1.94%
+  + Rukun Raharja (RAJA) [Saham - Happy Hapsoro]: +1.38%
+
+TOP LOSERS (semua kategori):
+  - Segi Investindo (SINI) [Saham - Happy Hapsoro]: -4.91%
+  - Petrindo Jaya Kreasi (CUAN) [Saham - Prajogo Pangestu]: -3.01%
+  - Chandra Daya Investasi (CDIA) [Saham - Prajogo Pangestu]: -2.86%
+  - Petrosea (PTRO) [Saham - Prajogo Pangestu]: -2.36%
+  - VIX - Index Volatilitas [Volatilitas]: -2.02%
+
+FOLLOW THE MONEY - ANALISIS ARUS DANA:
+  - DXY naik +0.19% -> dolar menguat, biasanya tekan aset berisiko & komoditas (risk-off)
+  - Yield US10Y turun -0.93% -> ekspektasi suku bunga melunak, biasanya dukung saham & emas (risk-on)
+  - VIX turun -2.02% -> kecemasan pasar mereda (risk-on)
+  - HYG (obligasi high yield) naik +0.22% -> spread kredit menyempit, nafsu risiko investor meningkat (risk-on)
+  - Tembaga (Dr. Copper) naik +0.13% -> ekspektasi permintaan industri/pertumbuhan global menguat (risk-on)
+  - USD/JPY naik +0.19% (Yen melemah) -> carry trade aktif, nafsu risiko tinggi (risk-on)
+  - Emas -0.67% & BTC -1.67% bergerak searah -> sinyal campuran, tidak dominan satu arah
+  - IHSG tertinggal -0.74 poin % dari S&P 500 -> dana relatif lebih memilih pasar AS/DM
+
+  [Konteks siklus] Yield Curve US10Y-3M: +0.06% -> Normal (landai positif)
+
+Skor sentimen: +3
+Kesimpulan: RISK-ON kuat: mayoritas sinyal makro condong ke aset berisiko (saham, kripto, komoditas industri). Aset aman (emas, obligasi, USD) relatif kurang diminati saat ini.
+
+Catatan: ini sintesis rule-based dari data harga historis, BUKAN rekomendasi investasi atau nasihat keuangan berlisensi. Selalu cross-check dengan analisis lain dan sesuaikan profil risiko Anda.
+
+BERITA TERBARU (30 headline masuk):
+  * IHSG Lesu ke 5.170 Awali Pekan Ini, 446 Saham Merah [CNN Indonesia - Ekonomi]
+  * Rupiah Kian Lesu ke Level Rp18.433 per Dolar AS Senin Sore [CNN Indonesia - Ekonomi]
+  * Kawasan Industri Artha Graha Jadi Tuan Rumah Pabrik Baterai CATIB [CNN Indonesia - Ekonomi]
+  * Prabowo Targetkan Hanya 70 BUMN Tersisa per Agustus 2027 [CNN Indonesia - Ekonomi]
+  * Menkeu Blak-blakan soal Fungsi Badan Pengadaan Baru Gagasan Prabowo [CNN Indonesia - Ekonomi]
+
+(Ringkasan otomatis dari Yahoo Finance & RSS feed)
