@@ -1,0 +1,51 @@
+MARKET UPDATE - 15 December 2026, 04:48 WIB
+
+USD/IDR: 18435 (+0.19%)
+
+DETAIL IHSG vs KAWASAN ASIA:
+  IHSG: 5131.81 (-0.75%)
+  vs Nikkei 225 (Jepang): -1.03% (selisih +0.28 poin %)
+  vs Hang Seng (Hong Kong): -1.24% (selisih +0.49 poin %)
+  vs Shanghai Composite (China): -0.17% (selisih -0.58 poin %)
+  vs Straits Times (Singapura): -1.27% (selisih +0.52 poin %)
+  Kesimpulan: IHSG unggul dari: Nikkei 225 (Jepang), Hang Seng (Hong Kong), Straits Times (Singapura); tertinggal dari: Shanghai Composite (China).
+
+TOP GAINERS (semua kategori):
+  + VIX - Index Volatilitas [Volatilitas]: +5.85%
+  + Petrosea (PTRO) [Saham - Prajogo Pangestu]: +5.31%
+  + Raharja Energi Cepu (RATU) [Saham - Happy Hapsoro]: +3.17%
+  + Minyak WTI [Komoditas]: +0.79%
+  + TLT - US Treasury 20Y+ ETF [Obligasi/Yield]: +0.68%
+
+TOP LOSERS (semua kategori):
+  - Bitcoin/USD [Kripto]: -6.20%
+  - Bukit Uluwatu Villa (BUVA) [Saham - Happy Hapsoro]: -4.76%
+  - Barito Pacific (BRPT) [Saham - Prajogo Pangestu]: -4.76%
+  - Rukun Raharja (RAJA) [Saham - Happy Hapsoro]: -3.64%
+  - Chandra Daya Investasi (CDIA) [Saham - Prajogo Pangestu]: -3.53%
+
+FOLLOW THE MONEY - ANALISIS ARUS DANA:
+  - DXY naik +0.43% -> dolar menguat, biasanya tekan aset berisiko & komoditas (risk-off)
+  - Yield US10Y turun -0.49% -> ekspektasi suku bunga melunak, biasanya dukung saham & emas (risk-on)
+  - VIX naik +5.85% -> kecemasan pasar meningkat (risk-off)
+  - HYG (obligasi high yield) turun -0.03% -> spread kredit melebar, investor menghindari risiko (risk-off)
+  - Tembaga (Dr. Copper) turun -1.81% -> ekspektasi pertumbuhan global melemah (risk-off)
+  - USD/JPY naik +0.24% (Yen melemah) -> carry trade aktif, nafsu risiko tinggi (risk-on)
+  - Emas -0.70% & BTC -6.20% bergerak searah -> sinyal campuran, tidak dominan satu arah
+  - IHSG unggul +0.40 poin % dari S&P 500 -> indikasi rotasi dana ke pasar Indonesia/EM
+
+  [Konteks siklus] Yield Curve US10Y-3M: +0.06% -> Normal (landai positif)
+
+Skor sentimen: -1
+Kesimpulan: Risk-off ringan: sedikit lebih banyak sinyal mendukung aset aman, tapi belum dominan penuh.
+
+Catatan: ini sintesis rule-based dari data harga historis, BUKAN rekomendasi investasi atau nasihat keuangan berlisensi. Selalu cross-check dengan analisis lain dan sesuaikan profil risiko Anda.
+
+BERITA TERBARU (30 headline masuk):
+  * Amran Respons Guyon Prabowo soal Wapres Merangkap Mentan [CNN Indonesia - Ekonomi]
+  * FOTO: Banjir Air Mata Saat Amran Sulaiman Pamit dari Kementan [CNN Indonesia - Ekonomi]
+  * Amran Minta Maaf ke Pegawai Kementan: Saya Banyak Salah dan Khilaf [CNN Indonesia - Ekonomi]
+  * Pendaftaran CPNS 2026 Sisa 6 Hari, Ini Daftar 10 Instansi Sepi Peminat [CNN Indonesia - Ekonomi]
+  * Harga Minyak Dunia Loyo ke US$84, Surplus Pasokan 2027 Bayangi Pasar [CNN Indonesia - Ekonomi]
+
+(Ringkasan otomatis dari Yahoo Finance & RSS feed)
