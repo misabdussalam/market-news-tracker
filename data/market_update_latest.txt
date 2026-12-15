@@ -1,51 +1,51 @@
-MARKET UPDATE - 15 December 2026, 04:48 WIB
+MARKET UPDATE - 15 December 2026, 15:49 WIB
 
-USD/IDR: 18435 (+0.19%)
+USD/IDR: 18328 (-0.39%)
 
 DETAIL IHSG vs KAWASAN ASIA:
-  IHSG: 5131.81 (-0.75%)
-  vs Nikkei 225 (Jepang): -1.03% (selisih +0.28 poin %)
-  vs Hang Seng (Hong Kong): -1.24% (selisih +0.49 poin %)
-  vs Shanghai Composite (China): -0.17% (selisih -0.58 poin %)
-  vs Straits Times (Singapura): -1.27% (selisih +0.52 poin %)
-  Kesimpulan: IHSG unggul dari: Nikkei 225 (Jepang), Hang Seng (Hong Kong), Straits Times (Singapura); tertinggal dari: Shanghai Composite (China).
+  IHSG: 5120.50 (-0.97%)
+  vs Nikkei 225 (Jepang): +1.94% (selisih -2.91 poin %)
+  vs Hang Seng (Hong Kong): -0.92% (selisih -0.05 poin %)
+  vs Shanghai Composite (China): -0.14% (selisih -0.83 poin %)
+  vs Straits Times (Singapura): -1.29% (selisih +0.32 poin %)
+  Kesimpulan: IHSG unggul dari: Straits Times (Singapura); tertinggal dari: Nikkei 225 (Jepang), Hang Seng (Hong Kong), Shanghai Composite (China).
 
 TOP GAINERS (semua kategori):
-  + VIX - Index Volatilitas [Volatilitas]: +5.85%
-  + Petrosea (PTRO) [Saham - Prajogo Pangestu]: +5.31%
-  + Raharja Energi Cepu (RATU) [Saham - Happy Hapsoro]: +3.17%
-  + Minyak WTI [Komoditas]: +0.79%
-  + TLT - US Treasury 20Y+ ETF [Obligasi/Yield]: +0.68%
+  + Raharja Energi Cepu (RATU) [Saham - Happy Hapsoro]: +4.98%
+  + Segi Investindo (SINI) [Saham - Happy Hapsoro]: +2.43%
+  + VIX - Index Volatilitas [Volatilitas]: +2.28%
+  + Nikkei 225 (Jepang) [Indeks Saham - Global]: +1.94%
+  + Copper Futures (Dr. Copper) [Komoditas]: +1.42%
 
 TOP LOSERS (semua kategori):
-  - Bitcoin/USD [Kripto]: -6.20%
-  - Bukit Uluwatu Villa (BUVA) [Saham - Happy Hapsoro]: -4.76%
-  - Barito Pacific (BRPT) [Saham - Prajogo Pangestu]: -4.76%
-  - Rukun Raharja (RAJA) [Saham - Happy Hapsoro]: -3.64%
-  - Chandra Daya Investasi (CDIA) [Saham - Prajogo Pangestu]: -3.53%
+  - Rukun Raharja (RAJA) [Saham - Happy Hapsoro]: -5.91%
+  - Bukit Uluwatu Villa (BUVA) [Saham - Happy Hapsoro]: -5.44%
+  - Sanurhasta Mitra (MINA) [Saham - Happy Hapsoro]: -5.06%
+  - Minyak Brent [Komoditas]: -3.23%
+  - Petrindo Jaya Kreasi (CUAN) [Saham - Prajogo Pangestu]: -3.11%
 
 FOLLOW THE MONEY - ANALISIS ARUS DANA:
-  - DXY naik +0.43% -> dolar menguat, biasanya tekan aset berisiko & komoditas (risk-off)
-  - Yield US10Y turun -0.49% -> ekspektasi suku bunga melunak, biasanya dukung saham & emas (risk-on)
-  - VIX naik +5.85% -> kecemasan pasar meningkat (risk-off)
-  - HYG (obligasi high yield) turun -0.03% -> spread kredit melebar, investor menghindari risiko (risk-off)
-  - Tembaga (Dr. Copper) turun -1.81% -> ekspektasi pertumbuhan global melemah (risk-off)
-  - USD/JPY naik +0.24% (Yen melemah) -> carry trade aktif, nafsu risiko tinggi (risk-on)
-  - Emas -0.70% & BTC -6.20% bergerak searah -> sinyal campuran, tidak dominan satu arah
-  - IHSG unggul +0.40 poin % dari S&P 500 -> indikasi rotasi dana ke pasar Indonesia/EM
+  - DXY turun +0.00% -> dolar melemah, biasanya dukung aset berisiko & komoditas (risk-on)
+  - Yield US10Y turun -0.04% -> ekspektasi suku bunga melunak, biasanya dukung saham & emas (risk-on)
+  - VIX naik +2.28% -> kecemasan pasar meningkat (risk-off)
+  - HYG (obligasi high yield) turun -0.05% -> spread kredit melebar, investor menghindari risiko (risk-off)
+  - Tembaga (Dr. Copper) naik +1.42% -> ekspektasi permintaan industri/pertumbuhan global menguat (risk-on)
+  - USD/JPY naik +0.34% (Yen melemah) -> carry trade aktif, nafsu risiko tinggi (risk-on)
+  - Emas naik (+0.54%) sementara BTC turun (-1.48%) -> pola klasik 'flight to safety' (risk-off)
+  - IHSG tertinggal -0.55 poin % dari S&P 500 -> dana relatif lebih memilih pasar AS/DM
 
   [Konteks siklus] Yield Curve US10Y-3M: +0.06% -> Normal (landai positif)
 
-Skor sentimen: -1
-Kesimpulan: Risk-off ringan: sedikit lebih banyak sinyal mendukung aset aman, tapi belum dominan penuh.
+Skor sentimen: +0
+Kesimpulan: CAMPURAN/tidak searah: sinyal-sinyal di atas berimbang. Pasar kemungkinan dalam fase konsolidasi/wait-and-see.
 
 Catatan: ini sintesis rule-based dari data harga historis, BUKAN rekomendasi investasi atau nasihat keuangan berlisensi. Selalu cross-check dengan analisis lain dan sesuaikan profil risiko Anda.
 
 BERITA TERBARU (30 headline masuk):
-  * Amran Respons Guyon Prabowo soal Wapres Merangkap Mentan [CNN Indonesia - Ekonomi]
-  * FOTO: Banjir Air Mata Saat Amran Sulaiman Pamit dari Kementan [CNN Indonesia - Ekonomi]
-  * Amran Minta Maaf ke Pegawai Kementan: Saya Banyak Salah dan Khilaf [CNN Indonesia - Ekonomi]
-  * Pendaftaran CPNS 2026 Sisa 6 Hari, Ini Daftar 10 Instansi Sepi Peminat [CNN Indonesia - Ekonomi]
-  * Harga Minyak Dunia Loyo ke US$84, Surplus Pasokan 2027 Bayangi Pasar [CNN Indonesia - Ekonomi]
+  * Menkop Usul KUR Bisa Disalurkan Berupa Alat dan Mesin Pascapanen [CNN Indonesia - Ekonomi]
+  * ASDP Beri Diskon Tarif hingga 21 Persen di 7 lintasan Ini saat Nataru [CNN Indonesia - Ekonomi]
+  * Diplomasi Prabowo Hasilkan Potensi Investasi Hampir Rp5.319 T [CNN Indonesia - Ekonomi]
+  * Kementerian ESDM Raih Opini Kualitas Tertinggi Pelayanan Publik 2026 [CNN Indonesia - Ekonomi]
+  * Suahasil Sebut Rasio Pajak RI Bisa 12,6 Persen Jika Insentif Dihitung [CNN Indonesia - Ekonomi]
 
 (Ringkasan otomatis dari Yahoo Finance & RSS feed)
