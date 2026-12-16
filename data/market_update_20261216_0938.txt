@@ -1,0 +1,51 @@
+MARKET UPDATE - 16 December 2026, 09:38 WIB
+
+USD/IDR: 18390 (-0.09%)
+
+DETAIL IHSG vs KAWASAN ASIA:
+  IHSG: 5076.00 (-1.83%)
+  vs Nikkei 225 (Jepang): -1.11% (selisih -0.72 poin %)
+  vs Hang Seng (Hong Kong): -1.68% (selisih -0.15 poin %)
+  vs Shanghai Composite (China): -0.29% (selisih -1.54 poin %)
+  vs Straits Times (Singapura): -1.39% (selisih -0.44 poin %)
+  Kesimpulan: IHSG tertinggal dari SELURUH indeks kawasan Asia yang dipantau -> kekuatan relatif rendah.
+
+TOP GAINERS (semua kategori):
+  + Bukit Uluwatu Villa (BUVA) [Saham - Happy Hapsoro]: +5.04%
+  + Sanurhasta Mitra (MINA) [Saham - Happy Hapsoro]: +4.00%
+  + Chandra Asri Petrochemical (TPIA) [Saham - Prajogo Pangestu]: +3.08%
+  + Raharja Energi Cepu (RATU) [Saham - Happy Hapsoro]: +3.02%
+  + Copper Futures (Dr. Copper) [Komoditas]: +0.93%
+
+TOP LOSERS (semua kategori):
+  - Dow Jones (AS) [Indeks Saham - Global]: +nan%
+  - Nasdaq Composite (AS) [Indeks Saham - Global]: +nan%
+  - TLT - US Treasury 20Y+ ETF [Obligasi/Yield]: +nan%
+  - HYG - High Yield Corp Bond ETF [Obligasi/Yield]: +nan%
+  - EEM - Emerging Markets ETF [Indeks Saham - Global]: +nan%
+
+FOLLOW THE MONEY - ANALISIS ARUS DANA:
+  - DXY naik +0.30% -> dolar menguat, biasanya tekan aset berisiko & komoditas (risk-off)
+  - Yield US10Y turun -0.49% -> ekspektasi suku bunga melunak, biasanya dukung saham & emas (risk-on)
+  - VIX turun -1.54% -> kecemasan pasar mereda (risk-on)
+  - HYG (obligasi high yield) turun +nan% -> spread kredit melebar, investor menghindari risiko (risk-off)
+  - Tembaga (Dr. Copper) naik +0.93% -> ekspektasi permintaan industri/pertumbuhan global menguat (risk-on)
+  - USD/JPY naik +0.20% (Yen melemah) -> carry trade aktif, nafsu risiko tinggi (risk-on)
+  - Emas -1.72% & BTC -1.05% bergerak searah -> sinyal campuran, tidak dominan satu arah
+  - IHSG tertinggal +nan poin % dari S&P 500 -> dana relatif lebih memilih pasar AS/DM
+
+  [Konteks siklus] Yield Curve US10Y-3M: +0.06% -> Normal (landai positif)
+
+Skor sentimen: +1
+Kesimpulan: Risk-on ringan: sedikit lebih banyak sinyal mendukung aset berisiko, tapi belum dominan penuh.
+
+Catatan: ini sintesis rule-based dari data harga historis, BUKAN rekomendasi investasi atau nasihat keuangan berlisensi. Selalu cross-check dengan analisis lain dan sesuaikan profil risiko Anda.
+
+BERITA TERBARU (45 headline masuk):
+  * Bos BI Sebut Bank RI Kuat Hadapi Gejolak Global, Ungkap Hal Ini [Detik Finance]
+  * Perawatan Intensif Lokomotif dan Gerbong Jelang Angkutan Nataru [Detik Finance]
+  * Cuan Sebelum Tayang, Avengers: Doomsday Sudah Raup Rp 9,2 Triliun [Detik Finance]
+  * UBS Gold Buka Suara Terseret Kasus Penyelundupan Emas Rp 2,2 T di AS [Detik Finance]
+  * KCI Siapkan 24 Ribu Perjalanan Kereta Selama Nataru [Detik Finance]
+
+(Ringkasan otomatis dari Yahoo Finance & RSS feed)
