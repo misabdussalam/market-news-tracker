@@ -1,0 +1,51 @@
+MARKET UPDATE - 16 December 2026, 18:46 WIB
+
+USD/IDR: 18345 (-0.34%)
+
+DETAIL IHSG vs KAWASAN ASIA:
+  IHSG: 5120.50 (-0.97%)
+  vs Nikkei 225 (Jepang): -0.83% (selisih -0.14 poin %)
+  vs Hang Seng (Hong Kong): -0.92% (selisih -0.05 poin %)
+  vs Shanghai Composite (China): +nan% (selisih +nan poin %)
+  vs Straits Times (Singapura): -1.29% (selisih +0.32 poin %)
+  Kesimpulan: IHSG unggul dari: Straits Times (Singapura); tertinggal dari: Nikkei 225 (Jepang), Hang Seng (Hong Kong), Shanghai Composite (China).
+
+TOP GAINERS (semua kategori):
+  + Minyak WTI [Komoditas]: +3.10%
+  + Minyak Brent [Komoditas]: +1.88%
+  + EEM - Emerging Markets ETF [Indeks Saham - Global]: +1.34%
+  + Nasdaq Composite (AS) [Indeks Saham - Global]: +1.22%
+  + US 10Y Treasury Yield [Obligasi/Yield]: +0.99%
+
+TOP LOSERS (semua kategori):
+  - Rukun Raharja (RAJA) [Saham - Happy Hapsoro]: +nan%
+  - Raharja Energi Cepu (RATU) [Saham - Happy Hapsoro]: +nan%
+  - Bukit Uluwatu Villa (BUVA) [Saham - Happy Hapsoro]: +nan%
+  - Sanurhasta Mitra (MINA) [Saham - Happy Hapsoro]: +nan%
+  - Segi Investindo (SINI) [Saham - Happy Hapsoro]: +nan%
+
+FOLLOW THE MONEY - ANALISIS ARUS DANA:
+  - DXY naik +0.86% -> dolar menguat, biasanya tekan aset berisiko & komoditas (risk-off)
+  - Yield US10Y naik +0.99% -> ekspektasi suku bunga/inflasi tinggi, tekan saham & emas (risk-off)
+  - VIX turun -5.39% -> kecemasan pasar mereda (risk-on)
+  - HYG (obligasi high yield) turun -0.10% -> spread kredit melebar, investor menghindari risiko (risk-off)
+  - Tembaga (Dr. Copper) naik +0.82% -> ekspektasi permintaan industri/pertumbuhan global menguat (risk-on)
+  - USD/JPY naik +0.29% (Yen melemah) -> carry trade aktif, nafsu risiko tinggi (risk-on)
+  - Emas -2.65% & BTC -2.72% bergerak searah -> sinyal campuran, tidak dominan satu arah
+  - IHSG tertinggal -1.94 poin % dari S&P 500 -> dana relatif lebih memilih pasar AS/DM
+
+  [Konteks siklus] Yield Curve US10Y-3M: +0.06% -> Normal (landai positif)
+
+Skor sentimen: -1
+Kesimpulan: Risk-off ringan: sedikit lebih banyak sinyal mendukung aset aman, tapi belum dominan penuh.
+
+Catatan: ini sintesis rule-based dari data harga historis, BUKAN rekomendasi investasi atau nasihat keuangan berlisensi. Selalu cross-check dengan analisis lain dan sesuaikan profil risiko Anda.
+
+BERITA TERBARU (45 headline masuk):
+  * Telan Rp 364 Triliun, Proyek Masela Diklaim Serap 12.000 Pekerja [Detik Finance]
+  * Bahlil Ungkap Progres Proyek Gas Abadi Masela [Detik Finance]
+  * Garuda Bidik 139 Pesawat Beroperasi 2027 [Detik Finance]
+  * 5 Pelabuhan Disiapkan buat Urai Kepadatan Penyeberangan Saat Nataru [Detik Finance]
+  * Kendaraan Pribadi Makin Banyak Dipakai Saat Nataru, Menhub Singgung Daya Beli [Detik Finance]
+
+(Ringkasan otomatis dari Yahoo Finance & RSS feed)
