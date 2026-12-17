@@ -1,0 +1,51 @@
+MARKET UPDATE - 17 December 2026, 01:58 WIB
+
+USD/IDR: 18401 (-0.03%)
+
+DETAIL IHSG vs KAWASAN ASIA:
+  IHSG: 5120.50 (-0.97%)
+  vs Nikkei 225 (Jepang): +1.79% (selisih -2.76 poin %)
+  vs Hang Seng (Hong Kong): -1.62% (selisih +0.65 poin %)
+  vs Shanghai Composite (China): +0.01% (selisih -0.98 poin %)
+  vs Straits Times (Singapura): -1.73% (selisih +0.76 poin %)
+  Kesimpulan: IHSG unggul dari: Hang Seng (Hong Kong), Straits Times (Singapura); tertinggal dari: Nikkei 225 (Jepang), Shanghai Composite (China).
+
+TOP GAINERS (semua kategori):
+  + Bukit Uluwatu Villa (BUVA) [Saham - Happy Hapsoro]: +5.04%
+  + Minyak WTI [Komoditas]: +4.06%
+  + Sanurhasta Mitra (MINA) [Saham - Happy Hapsoro]: +4.00%
+  + Copper Futures (Dr. Copper) [Komoditas]: +3.10%
+  + Chandra Asri Petrochemical (TPIA) [Saham - Prajogo Pangestu]: +3.08%
+
+TOP LOSERS (semua kategori):
+  - Segi Investindo (SINI) [Saham - Happy Hapsoro]: -6.82%
+  - VIX - Index Volatilitas [Volatilitas]: -6.42%
+  - TLT - US Treasury 20Y+ ETF [Obligasi/Yield]: +nan%
+  - HYG - High Yield Corp Bond ETF [Obligasi/Yield]: +nan%
+  - EEM - Emerging Markets ETF [Indeks Saham - Global]: +nan%
+
+FOLLOW THE MONEY - ANALISIS ARUS DANA:
+  - DXY naik +0.73% -> dolar menguat, biasanya tekan aset berisiko & komoditas (risk-off)
+  - Yield US10Y naik +1.16% -> ekspektasi suku bunga/inflasi tinggi, tekan saham & emas (risk-off)
+  - VIX turun -6.42% -> kecemasan pasar mereda (risk-on)
+  - HYG (obligasi high yield) turun +nan% -> spread kredit melebar, investor menghindari risiko (risk-off)
+  - Tembaga (Dr. Copper) naik +3.10% -> ekspektasi permintaan industri/pertumbuhan global menguat (risk-on)
+  - USD/JPY naik +0.18% (Yen melemah) -> carry trade aktif, nafsu risiko tinggi (risk-on)
+  - BTC naik (+1.62%) sementara emas turun (-1.40%) -> uang mengejar aset berisiko (risk-on)
+  - IHSG tertinggal -2.14 poin % dari S&P 500 -> dana relatif lebih memilih pasar AS/DM
+
+  [Konteks siklus] Yield Curve US10Y-3M: +0.06% -> Normal (landai positif)
+
+Skor sentimen: +0
+Kesimpulan: CAMPURAN/tidak searah: sinyal-sinyal di atas berimbang. Pasar kemungkinan dalam fase konsolidasi/wait-and-see.
+
+Catatan: ini sintesis rule-based dari data harga historis, BUKAN rekomendasi investasi atau nasihat keuangan berlisensi. Selalu cross-check dengan analisis lain dan sesuaikan profil risiko Anda.
+
+BERITA TERBARU (30 headline masuk):
+  * Efek Domino Larangan Truk Nataru, Devisa Bisa Melayang, Logistik Mahal [CNN Indonesia - Ekonomi]
+  * BI Rate Naik, Seberapa Mahal Harga yang Harus Dibayar Ekonomi RI? [CNN Indonesia - Ekonomi]
+  * Danantara Buka Portal NADI Buat Publik, Eksportir Sawit Cs Bisa Daftar [CNN Indonesia - Ekonomi]
+  * FOTO: Harga Singkong Meroket, Perajin Tapioka Menjerit [CNN Indonesia - Ekonomi]
+  * IHSG Diproyeksi Lanjut Melemah Hari Ini [CNN Indonesia - Ekonomi]
+
+(Ringkasan otomatis dari Yahoo Finance & RSS feed)
