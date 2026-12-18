@@ -1,0 +1,51 @@
+MARKET UPDATE - 18 December 2026, 01:02 WIB
+
+USD/IDR: 18324 (-0.41%)
+
+DETAIL IHSG vs KAWASAN ASIA:
+  IHSG: 5076.00 (-0.87%)
+  vs Nikkei 225 (Jepang): +4.79% (selisih -5.66 poin %)
+  vs Hang Seng (Hong Kong): -0.77% (selisih -0.10 poin %)
+  vs Shanghai Composite (China): +nan% (selisih +nan poin %)
+  vs Straits Times (Singapura): -0.10% (selisih -0.77 poin %)
+  Kesimpulan: IHSG tertinggal dari SELURUH indeks kawasan Asia yang dipantau -> kekuatan relatif rendah.
+
+TOP GAINERS (semua kategori):
+  + Raharja Energi Cepu (RATU) [Saham - Happy Hapsoro]: +5.44%
+  + Copper Futures (Dr. Copper) [Komoditas]: +4.99%
+  + Nikkei 225 (Jepang) [Indeks Saham - Global]: +4.79%
+  + Nasdaq Composite (AS) [Indeks Saham - Global]: +4.14%
+  + S&P 500 (AS) [Indeks Saham - Global]: +3.19%
+
+TOP LOSERS (semua kategori):
+  - VIX - Index Volatilitas [Volatilitas]: -14.26%
+  - Shanghai Composite (China) [Indeks Saham - Global]: +nan%
+  - TLT - US Treasury 20Y+ ETF [Obligasi/Yield]: +nan%
+  - HYG - High Yield Corp Bond ETF [Obligasi/Yield]: +nan%
+  - EEM - Emerging Markets ETF [Indeks Saham - Global]: +nan%
+
+FOLLOW THE MONEY - ANALISIS ARUS DANA:
+  - DXY turun -0.56% -> dolar melemah, biasanya dukung aset berisiko & komoditas (risk-on)
+  - Yield US10Y naik +1.55% -> ekspektasi suku bunga/inflasi tinggi, tekan saham & emas (risk-off)
+  - VIX turun -14.26% -> kecemasan pasar mereda (risk-on)
+  - HYG (obligasi high yield) turun +nan% -> spread kredit melebar, investor menghindari risiko (risk-off)
+  - Tembaga (Dr. Copper) naik +4.99% -> ekspektasi permintaan industri/pertumbuhan global menguat (risk-on)
+  - USD/JPY turun -0.51% (Yen menguat) -> unwind carry trade, biasanya dibarengi aksi jual aset berisiko (risk-off)
+  - Emas +2.05% & BTC +2.97% bergerak searah -> sinyal campuran, tidak dominan satu arah
+  - IHSG tertinggal -4.06 poin % dari S&P 500 -> dana relatif lebih memilih pasar AS/DM
+
+  [Konteks siklus] Yield Curve US10Y-3M: +0.07% -> Normal (landai positif)
+
+Skor sentimen: -1
+Kesimpulan: Risk-off ringan: sedikit lebih banyak sinyal mendukung aset aman, tapi belum dominan penuh.
+
+Catatan: ini sintesis rule-based dari data harga historis, BUKAN rekomendasi investasi atau nasihat keuangan berlisensi. Selalu cross-check dengan analisis lain dan sesuaikan profil risiko Anda.
+
+BERITA TERBARU (45 headline masuk):
+  * OJK Singgung Keterbukaan Usai RANS Bicara soal Jasa Influencer [Detik Finance]
+  * 2 Penyebab Bos Nvidia Kehilangan Harta Rp 1.840 Triliun [Detik Finance]
+  * OJK Buka Suara soal IHSG Merah Melulu [Detik Finance]
+  * Potret Aktivitas Pasar Benhil, Ruang Ekonomi Warga di Tengah Gedung Jakarta [Detik Finance]
+  * Email Tagihan Pajak Rp 1,2 Juta ke Mahfud MD Ternyata Palsu! [Detik Finance]
+
+(Ringkasan otomatis dari Yahoo Finance & RSS feed)
