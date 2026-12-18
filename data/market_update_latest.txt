@@ -1,51 +1,51 @@
-MARKET UPDATE - 18 December 2026, 01:02 WIB
+MARKET UPDATE - 18 December 2026, 14:50 WIB
 
-USD/IDR: 18324 (-0.41%)
+USD/IDR: 18355 (-0.24%)
 
 DETAIL IHSG vs KAWASAN ASIA:
-  IHSG: 5076.00 (-0.87%)
-  vs Nikkei 225 (Jepang): +4.79% (selisih -5.66 poin %)
-  vs Hang Seng (Hong Kong): -0.77% (selisih -0.10 poin %)
-  vs Shanghai Composite (China): +nan% (selisih +nan poin %)
-  vs Straits Times (Singapura): -0.10% (selisih -0.77 poin %)
-  Kesimpulan: IHSG tertinggal dari SELURUH indeks kawasan Asia yang dipantau -> kekuatan relatif rendah.
+  IHSG: 5191.50 (+2.57%)
+  vs Nikkei 225 (Jepang): +1.20% (selisih +1.37 poin %)
+  vs Hang Seng (Hong Kong): +0.61% (selisih +1.96 poin %)
+  vs Shanghai Composite (China): +0.10% (selisih +2.47 poin %)
+  vs Straits Times (Singapura): +0.38% (selisih +2.19 poin %)
+  Kesimpulan: IHSG mengungguli SELURUH indeks kawasan Asia yang dipantau -> kekuatan relatif tinggi.
 
 TOP GAINERS (semua kategori):
-  + Raharja Energi Cepu (RATU) [Saham - Happy Hapsoro]: +5.44%
-  + Copper Futures (Dr. Copper) [Komoditas]: +4.99%
-  + Nikkei 225 (Jepang) [Indeks Saham - Global]: +4.79%
-  + Nasdaq Composite (AS) [Indeks Saham - Global]: +4.14%
-  + S&P 500 (AS) [Indeks Saham - Global]: +3.19%
+  + Raharja Energi Cepu (RATU) [Saham - Happy Hapsoro]: +25.00%
+  + Rukun Raharja (RAJA) [Saham - Happy Hapsoro]: +15.66%
+  + Bukit Uluwatu Villa (BUVA) [Saham - Happy Hapsoro]: +6.38%
+  + Sanurhasta Mitra (MINA) [Saham - Happy Hapsoro]: +5.30%
+  + Chandra Asri Petrochemical (TPIA) [Saham - Prajogo Pangestu]: +4.58%
 
 TOP LOSERS (semua kategori):
-  - VIX - Index Volatilitas [Volatilitas]: -14.26%
-  - Shanghai Composite (China) [Indeks Saham - Global]: +nan%
-  - TLT - US Treasury 20Y+ ETF [Obligasi/Yield]: +nan%
-  - HYG - High Yield Corp Bond ETF [Obligasi/Yield]: +nan%
-  - EEM - Emerging Markets ETF [Indeks Saham - Global]: +nan%
+  - Barito Renewables Energy (BREN) [Saham - Prajogo Pangestu]: -6.11%
+  - Emas (XAU/USD) [Komoditas]: -2.21%
+  - Chandra Daya Investasi (CDIA) [Saham - Prajogo Pangestu]: -1.82%
+  - Minyak Brent [Komoditas]: -1.81%
+  - EEM - Emerging Markets ETF [Indeks Saham - Global]: -1.55%
 
 FOLLOW THE MONEY - ANALISIS ARUS DANA:
-  - DXY turun -0.56% -> dolar melemah, biasanya dukung aset berisiko & komoditas (risk-on)
-  - Yield US10Y naik +1.55% -> ekspektasi suku bunga/inflasi tinggi, tekan saham & emas (risk-off)
-  - VIX turun -14.26% -> kecemasan pasar mereda (risk-on)
-  - HYG (obligasi high yield) turun +nan% -> spread kredit melebar, investor menghindari risiko (risk-off)
-  - Tembaga (Dr. Copper) naik +4.99% -> ekspektasi permintaan industri/pertumbuhan global menguat (risk-on)
-  - USD/JPY turun -0.51% (Yen menguat) -> unwind carry trade, biasanya dibarengi aksi jual aset berisiko (risk-off)
-  - Emas +2.05% & BTC +2.97% bergerak searah -> sinyal campuran, tidak dominan satu arah
-  - IHSG tertinggal -4.06 poin % dari S&P 500 -> dana relatif lebih memilih pasar AS/DM
+  - DXY naik +0.29% -> dolar menguat, biasanya tekan aset berisiko & komoditas (risk-off)
+  - Yield US10Y naik +0.12% -> ekspektasi suku bunga/inflasi tinggi, tekan saham & emas (risk-off)
+  - VIX turun -0.34% -> kecemasan pasar mereda (risk-on)
+  - HYG (obligasi high yield) turun -0.45% -> spread kredit melebar, investor menghindari risiko (risk-off)
+  - Tembaga (Dr. Copper) naik +0.51% -> ekspektasi permintaan industri/pertumbuhan global menguat (risk-on)
+  - USD/JPY turun -0.27% (Yen menguat) -> unwind carry trade, biasanya dibarengi aksi jual aset berisiko (risk-off)
+  - BTC naik (+0.84%) sementara emas turun (-2.21%) -> uang mengejar aset berisiko (risk-on)
+  - IHSG unggul +2.26 poin % dari S&P 500 -> indikasi rotasi dana ke pasar Indonesia/EM
 
   [Konteks siklus] Yield Curve US10Y-3M: +0.07% -> Normal (landai positif)
 
-Skor sentimen: -1
-Kesimpulan: Risk-off ringan: sedikit lebih banyak sinyal mendukung aset aman, tapi belum dominan penuh.
+Skor sentimen: +0
+Kesimpulan: CAMPURAN/tidak searah: sinyal-sinyal di atas berimbang. Pasar kemungkinan dalam fase konsolidasi/wait-and-see.
 
 Catatan: ini sintesis rule-based dari data harga historis, BUKAN rekomendasi investasi atau nasihat keuangan berlisensi. Selalu cross-check dengan analisis lain dan sesuaikan profil risiko Anda.
 
-BERITA TERBARU (45 headline masuk):
-  * OJK Singgung Keterbukaan Usai RANS Bicara soal Jasa Influencer [Detik Finance]
-  * 2 Penyebab Bos Nvidia Kehilangan Harta Rp 1.840 Triliun [Detik Finance]
-  * OJK Buka Suara soal IHSG Merah Melulu [Detik Finance]
-  * Potret Aktivitas Pasar Benhil, Ruang Ekonomi Warga di Tengah Gedung Jakarta [Detik Finance]
-  * Email Tagihan Pajak Rp 1,2 Juta ke Mahfud MD Ternyata Palsu! [Detik Finance]
+BERITA TERBARU (30 headline masuk):
+  * Kemenhub Respons Pengusaha soal Relaksasi Angkutan Barang saat Nataru [CNN Indonesia - Ekonomi]
+  * Bahlil Pastikan Harga BBM Subsidi Tak Naik Sampai 31 Desember 2026 [CNN Indonesia - Ekonomi]
+  * OJK Cabut Izin BPR Wira Ardana Sejahtera di Sukoharjo [CNN Indonesia - Ekonomi]
+  * Pemerintah Jamin Pasokan Energi dan Stabilitas Harga Jelang Nataru [CNN Indonesia - Ekonomi]
+  * Kemenhub Ancam Blacklist Agen Perjalanan Online yang Rugikan Konsumen [CNN Indonesia - Ekonomi]
 
 (Ringkasan otomatis dari Yahoo Finance & RSS feed)
