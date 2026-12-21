@@ -1,51 +1,51 @@
-MARKET UPDATE - 21 December 2026, 00:47 WIB
+MARKET UPDATE - 21 December 2026, 17:45 WIB
 
-USD/IDR: 18355 (-0.40%)
+USD/IDR: 18426 (-0.01%)
 
 DETAIL IHSG vs KAWASAN ASIA:
   IHSG: 5191.50 (+2.57%)
-  vs Nikkei 225 (Jepang): +1.03% (selisih +1.54 poin %)
+  vs Nikkei 225 (Jepang): +1.20% (selisih +1.37 poin %)
   vs Hang Seng (Hong Kong): +0.61% (selisih +1.96 poin %)
-  vs Shanghai Composite (China): +0.10% (selisih +2.47 poin %)
+  vs Shanghai Composite (China): +nan% (selisih +nan poin %)
   vs Straits Times (Singapura): +0.38% (selisih +2.19 poin %)
-  Kesimpulan: IHSG mengungguli SELURUH indeks kawasan Asia yang dipantau -> kekuatan relatif tinggi.
+  Kesimpulan: IHSG unggul dari: Nikkei 225 (Jepang), Hang Seng (Hong Kong), Straits Times (Singapura); tertinggal dari: Shanghai Composite (China).
 
 TOP GAINERS (semua kategori):
-  + Raharja Energi Cepu (RATU) [Saham - Happy Hapsoro]: +25.00%
-  + Rukun Raharja (RAJA) [Saham - Happy Hapsoro]: +15.66%
-  + Bukit Uluwatu Villa (BUVA) [Saham - Happy Hapsoro]: +6.38%
-  + Sanurhasta Mitra (MINA) [Saham - Happy Hapsoro]: +5.30%
-  + Chandra Asri Petrochemical (TPIA) [Saham - Prajogo Pangestu]: +4.58%
+  + IHSG (Composite) [Indeks Saham - Indonesia]: +2.57%
+  + VIX - Index Volatilitas [Volatilitas]: +2.19%
+  + Copper Futures (Dr. Copper) [Komoditas]: +1.75%
+  + DAX (Jerman) [Indeks Saham - Global]: +1.26%
+  + Nikkei 225 (Jepang) [Indeks Saham - Global]: +1.20%
 
 TOP LOSERS (semua kategori):
-  - VIX - Index Volatilitas [Volatilitas]: -14.67%
-  - Barito Renewables Energy (BREN) [Saham - Prajogo Pangestu]: -6.11%
-  - Bitcoin/USD [Kripto]: -2.02%
-  - Minyak Brent [Komoditas]: -1.84%
-  - Chandra Daya Investasi (CDIA) [Saham - Prajogo Pangestu]: -1.82%
+  - Rukun Raharja (RAJA) [Saham - Happy Hapsoro]: +nan%
+  - Raharja Energi Cepu (RATU) [Saham - Happy Hapsoro]: +nan%
+  - Bukit Uluwatu Villa (BUVA) [Saham - Happy Hapsoro]: +nan%
+  - Sanurhasta Mitra (MINA) [Saham - Happy Hapsoro]: +nan%
+  - Segi Investindo (SINI) [Saham - Happy Hapsoro]: +nan%
 
 FOLLOW THE MONEY - ANALISIS ARUS DANA:
-  - DXY turun -0.00% -> dolar melemah, biasanya dukung aset berisiko & komoditas (risk-on)
-  - Yield US10Y naik +0.16% -> ekspektasi suku bunga/inflasi tinggi, tekan saham & emas (risk-off)
-  - VIX turun -14.67% -> kecemasan pasar mereda (risk-on)
-  - HYG (obligasi high yield) naik +0.27% -> spread kredit menyempit, nafsu risiko investor meningkat (risk-on)
-  - Tembaga (Dr. Copper) naik +2.09% -> ekspektasi permintaan industri/pertumbuhan global menguat (risk-on)
-  - USD/JPY naik +0.05% (Yen melemah) -> carry trade aktif, nafsu risiko tinggi (risk-on)
-  - Emas naik (+0.66%) sementara BTC turun (-2.02%) -> pola klasik 'flight to safety' (risk-off)
-  - IHSG unggul +1.11 poin % dari S&P 500 -> indikasi rotasi dana ke pasar Indonesia/EM
+  - DXY turun -0.07% -> dolar melemah, biasanya dukung aset berisiko & komoditas (risk-on)
+  - Yield US10Y naik +0.68% -> ekspektasi suku bunga/inflasi tinggi, tekan saham & emas (risk-off)
+  - VIX naik +2.19% -> kecemasan pasar meningkat (risk-off)
+  - HYG (obligasi high yield) turun -0.03% -> spread kredit melebar, investor menghindari risiko (risk-off)
+  - Tembaga (Dr. Copper) naik +1.75% -> ekspektasi permintaan industri/pertumbuhan global menguat (risk-on)
+  - USD/JPY naik +0.09% (Yen melemah) -> carry trade aktif, nafsu risiko tinggi (risk-on)
+  - Emas -1.08% & BTC -3.16% bergerak searah -> sinyal campuran, tidak dominan satu arah
+  - IHSG unggul +2.04 poin % dari S&P 500 -> indikasi rotasi dana ke pasar Indonesia/EM
 
   [Konteks siklus] Yield Curve US10Y-3M: +0.07% -> Normal (landai positif)
 
-Skor sentimen: +4
-Kesimpulan: RISK-ON kuat: mayoritas sinyal makro condong ke aset berisiko (saham, kripto, komoditas industri). Aset aman (emas, obligasi, USD) relatif kurang diminati saat ini.
+Skor sentimen: +1
+Kesimpulan: Risk-on ringan: sedikit lebih banyak sinyal mendukung aset berisiko, tapi belum dominan penuh.
 
 Catatan: ini sintesis rule-based dari data harga historis, BUKAN rekomendasi investasi atau nasihat keuangan berlisensi. Selalu cross-check dengan analisis lain dan sesuaikan profil risiko Anda.
 
 BERITA TERBARU (45 headline masuk):
-  * Harga Tapioka Mahal, Amran Singgung Kondisi Petani [Detik Finance]
-  * 120 Ribu Penumpang Diprediksi Padati Pelabuhan Tanjung Perak saat Nataru [Detik Finance]
-  * Rp 472 T Dana Pemerintah Mengalir ke Desa, Ini Rinciannya [Detik Finance]
-  * Amran Buka Suara soal Banjir, Minta Jangan Pasrah [Detik Finance]
-  * Upaya Jaga Stabilitas Rupiah, BI Rate Naik 6,25% [Detik Finance]
+  * Saham Perusahaan Semen Milik HKI Bakal Diakuisisi [Detik Finance]
+  * KAI Rawat Lokomotif di Depo Ketapang, Pastikan Kesiapan Angkutan Nataru [Detik Finance]
+  * Pemerintah Jamin Pangan Nataru Aman, Akui Harga Cabai &amp; Beras Naik [Detik Finance]
+  * PLTS 100 GW Tak Otomatis Pensiunkan PLTU [Detik Finance]
+  * Kata Zulhas soal Calon Menteri Pertanian Pengganti Amran [Detik Finance]
 
 (Ringkasan otomatis dari Yahoo Finance & RSS feed)
