@@ -1,0 +1,51 @@
+MARKET UPDATE - 22 December 2026, 02:55 WIB
+
+USD/IDR: 18419 (-0.05%)
+
+DETAIL IHSG vs KAWASAN ASIA:
+  IHSG: 5170.34 (-0.41%)
+  vs Nikkei 225 (Jepang): +0.08% (selisih -0.49 poin %)
+  vs Hang Seng (Hong Kong): +0.50% (selisih -0.91 poin %)
+  vs Shanghai Composite (China): -0.25% (selisih -0.16 poin %)
+  vs Straits Times (Singapura): +0.26% (selisih -0.67 poin %)
+  Kesimpulan: IHSG tertinggal dari SELURUH indeks kawasan Asia yang dipantau -> kekuatan relatif rendah.
+
+TOP GAINERS (semua kategori):
+  + Raharja Energi Cepu (RATU) [Saham - Happy Hapsoro]: +8.79%
+  + Segi Investindo (SINI) [Saham - Happy Hapsoro]: +7.30%
+  + Petrosea (PTRO) [Saham - Prajogo Pangestu]: +6.85%
+  + Rukun Raharja (RAJA) [Saham - Happy Hapsoro]: +4.31%
+  + Petrindo Jaya Kreasi (CUAN) [Saham - Prajogo Pangestu]: +2.40%
+
+TOP LOSERS (semua kategori):
+  - VIX - Index Volatilitas [Volatilitas]: -2.24%
+  - Bitcoin/USD [Kripto]: -2.23%
+  - Minyak Brent [Komoditas]: -1.73%
+  - Emas (XAU/USD) [Komoditas]: -1.30%
+  - Barito Renewables Energy (BREN) [Saham - Prajogo Pangestu]: -0.70%
+
+FOLLOW THE MONEY - ANALISIS ARUS DANA:
+  - DXY turun -0.03% -> dolar melemah, biasanya dukung aset berisiko & komoditas (risk-on)
+  - Yield US10Y naik +0.62% -> ekspektasi suku bunga/inflasi tinggi, tekan saham & emas (risk-off)
+  - VIX turun -2.24% -> kecemasan pasar mereda (risk-on)
+  - HYG (obligasi high yield) naik +0.16% -> spread kredit menyempit, nafsu risiko investor meningkat (risk-on)
+  - Tembaga (Dr. Copper) naik +2.15% -> ekspektasi permintaan industri/pertumbuhan global menguat (risk-on)
+  - USD/JPY naik +0.06% (Yen melemah) -> carry trade aktif, nafsu risiko tinggi (risk-on)
+  - Emas -1.30% & BTC -2.23% bergerak searah -> sinyal campuran, tidak dominan satu arah
+  - IHSG tertinggal -1.07 poin % dari S&P 500 -> dana relatif lebih memilih pasar AS/DM
+
+  [Konteks siklus] Yield Curve US10Y-3M: +0.07% -> Normal (landai positif)
+
+Skor sentimen: +3
+Kesimpulan: RISK-ON kuat: mayoritas sinyal makro condong ke aset berisiko (saham, kripto, komoditas industri). Aset aman (emas, obligasi, USD) relatif kurang diminati saat ini.
+
+Catatan: ini sintesis rule-based dari data harga historis, BUKAN rekomendasi investasi atau nasihat keuangan berlisensi. Selalu cross-check dengan analisis lain dan sesuaikan profil risiko Anda.
+
+BERITA TERBARU (45 headline masuk):
+  * Harga Emas Antam Anjlok Sedalam Ini [Detik Finance]
+  * Dolar AS Menguat ke Level Rp 18.422 [Detik Finance]
+  * IHSG Dibuka Melemah 0,13% ke Level 5.185 [Detik Finance]
+  * PHE Kumpulkan 108 Delegasi Bahas Inovasi di Sektor Hulu Migas [Detik Finance]
+  * Harga Daging-Telur Naik Jelang Nataru [Detik Finance]
+
+(Ringkasan otomatis dari Yahoo Finance & RSS feed)
