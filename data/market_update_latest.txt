@@ -1,14 +1,14 @@
-MARKET UPDATE - 22 December 2026, 15:42 WIB
+MARKET UPDATE - 23 December 2026, 01:49 WIB
 
-USD/IDR: 18440 (+0.11%)
+USD/IDR: 18440 (+0.33%)
 
 DETAIL IHSG vs KAWASAN ASIA:
-  IHSG: 5186.45 (-0.10%)
-  vs Nikkei 225 (Jepang): +1.58% (selisih -1.68 poin %)
-  vs Hang Seng (Hong Kong): +0.07% (selisih -0.17 poin %)
-  vs Shanghai Composite (China): -0.59% (selisih +0.49 poin %)
-  vs Straits Times (Singapura): +0.20% (selisih -0.30 poin %)
-  Kesimpulan: IHSG unggul dari: Shanghai Composite (China); tertinggal dari: Nikkei 225 (Jepang), Hang Seng (Hong Kong), Straits Times (Singapura).
+  IHSG: 5191.83 (+0.01%)
+  vs Nikkei 225 (Jepang): -1.56% (selisih +1.57 poin %)
+  vs Hang Seng (Hong Kong): +1.43% (selisih -1.42 poin %)
+  vs Shanghai Composite (China): -0.89% (selisih +0.90 poin %)
+  vs Straits Times (Singapura): +0.50% (selisih -0.49 poin %)
+  Kesimpulan: IHSG unggul dari: Nikkei 225 (Jepang), Shanghai Composite (China); tertinggal dari: Hang Seng (Hong Kong), Straits Times (Singapura).
 
 TOP GAINERS (semua kategori):
   + Barito Pacific (BRPT) [Saham - Prajogo Pangestu]: +9.38%
@@ -20,32 +20,32 @@ TOP GAINERS (semua kategori):
 TOP LOSERS (semua kategori):
   - Sanurhasta Mitra (MINA) [Saham - Happy Hapsoro]: -3.12%
   - Bukit Uluwatu Villa (BUVA) [Saham - Happy Hapsoro]: -1.92%
-  - EEM - Emerging Markets ETF [Indeks Saham - Global]: -1.75%
-  - Nasdaq Composite (AS) [Indeks Saham - Global]: -1.17%
-  - Shanghai Composite (China) [Indeks Saham - Global]: -0.59%
+  - TLT - US Treasury 20Y+ ETF [Obligasi/Yield]: +nan%
+  - HYG - High Yield Corp Bond ETF [Obligasi/Yield]: +nan%
+  - EEM - Emerging Markets ETF [Indeks Saham - Global]: +nan%
 
 FOLLOW THE MONEY - ANALISIS ARUS DANA:
-  - DXY turun -0.06% -> dolar melemah, biasanya dukung aset berisiko & komoditas (risk-on)
+  - DXY naik +0.01% -> dolar menguat, biasanya tekan aset berisiko & komoditas (risk-off)
   - Yield US10Y naik +0.02% -> ekspektasi suku bunga/inflasi tinggi, tekan saham & emas (risk-off)
-  - VIX naik +1.82% -> kecemasan pasar meningkat (risk-off)
-  - HYG (obligasi high yield) turun -0.11% -> spread kredit melebar, investor menghindari risiko (risk-off)
-  - Tembaga (Dr. Copper) naik +0.93% -> ekspektasi permintaan industri/pertumbuhan global menguat (risk-on)
-  - USD/JPY turun -0.08% (Yen menguat) -> unwind carry trade, biasanya dibarengi aksi jual aset berisiko (risk-off)
-  - BTC naik (+1.29%) sementara emas turun (-0.24%) -> uang mengejar aset berisiko (risk-on)
-  - IHSG unggul +0.45 poin % dari S&P 500 -> indikasi rotasi dana ke pasar Indonesia/EM
+  - VIX naik +2.06% -> kecemasan pasar meningkat (risk-off)
+  - HYG (obligasi high yield) turun +nan% -> spread kredit melebar, investor menghindari risiko (risk-off)
+  - Tembaga (Dr. Copper) naik +1.03% -> ekspektasi permintaan industri/pertumbuhan global menguat (risk-on)
+  - USD/JPY turun -0.01% (Yen menguat) -> unwind carry trade, biasanya dibarengi aksi jual aset berisiko (risk-off)
+  - BTC naik (+4.62%) sementara emas turun (-0.75%) -> uang mengejar aset berisiko (risk-on)
+  - IHSG unggul +0.43 poin % dari S&P 500 -> indikasi rotasi dana ke pasar Indonesia/EM
 
   [Konteks siklus] Yield Curve US10Y-3M: +0.07% -> Normal (landai positif)
 
-Skor sentimen: +0
-Kesimpulan: CAMPURAN/tidak searah: sinyal-sinyal di atas berimbang. Pasar kemungkinan dalam fase konsolidasi/wait-and-see.
+Skor sentimen: -2
+Kesimpulan: Risk-off ringan: sedikit lebih banyak sinyal mendukung aset aman, tapi belum dominan penuh.
 
 Catatan: ini sintesis rule-based dari data harga historis, BUKAN rekomendasi investasi atau nasihat keuangan berlisensi. Selalu cross-check dengan analisis lain dan sesuaikan profil risiko Anda.
 
 BERITA TERBARU (45 headline masuk):
-  * 13 Kapal Feri Disiapkan Layani Penyeberangan Nataru 2026/2027 di Ternate [Detik Finance]
-  * Pembatasan Truk Saat Nataru Dilonggarkan, Ini Jadwal Terbaru [Detik Finance]
-  * Bahlil Perkuat Komitmen Antikorupsi di Sektor Energi dan Hilirisasi [Detik Finance]
-  * OJK Minta Bank Perkuat Keamanan Siber dan Respons Hoaks di Medsos [Detik Finance]
-  * Konsumsi Jelang Nataru, Transaksi Mandiri Kartu Kredit Tumbuh 18% [Detik Finance]
+  * Harga Cabai di Jakarta Makin Pedas, Tembus Rp 107.500/Kg! [Detik Finance]
+  * Alasan Truk Barang Dikasih Kelonggaran Wira-wiri Saat Nataru [Detik Finance]
+  * Fee Ekspor Batu Bara via DSI Rp 2,5 Juta &amp; 0,5%, Buat Apa? [Detik Finance]
+  * Mengenal GEM Indonesia, Penggerak Pameran Bisnis Berskala Internasional [Detik Finance]
+  * GEM Indonesia Mantapkan Kiprah, Hadirkan Pameran Berstandar Global [Detik Finance]
 
 (Ringkasan otomatis dari Yahoo Finance & RSS feed)
