@@ -1,51 +1,51 @@
-MARKET UPDATE - 23 December 2026, 15:39 WIB
+MARKET UPDATE - 24 December 2026, 02:01 WIB
 
-USD/IDR: 18442 (+0.34%)
+USD/IDR: 18401 (+0.12%)
 
 DETAIL IHSG vs KAWASAN ASIA:
-  IHSG: 5189.21 (-0.05%)
-  vs Nikkei 225 (Jepang): +1.58% (selisih -1.63 poin %)
-  vs Hang Seng (Hong Kong): +1.70% (selisih -1.75 poin %)
-  vs Shanghai Composite (China): -1.26% (selisih +1.21 poin %)
-  vs Straits Times (Singapura): +0.66% (selisih -0.71 poin %)
-  Kesimpulan: IHSG unggul dari: Shanghai Composite (China); tertinggal dari: Nikkei 225 (Jepang), Hang Seng (Hong Kong), Straits Times (Singapura).
+  IHSG: 5186.45 (-0.10%)
+  vs Nikkei 225 (Jepang): -0.67% (selisih +0.57 poin %)
+  vs Hang Seng (Hong Kong): +1.59% (selisih -1.69 poin %)
+  vs Shanghai Composite (China): -0.79% (selisih +0.69 poin %)
+  vs Straits Times (Singapura): +0.66% (selisih -0.76 poin %)
+  Kesimpulan: IHSG unggul dari: Nikkei 225 (Jepang), Shanghai Composite (China); tertinggal dari: Hang Seng (Hong Kong), Straits Times (Singapura).
 
 TOP GAINERS (semua kategori):
   + Petrosea (PTRO) [Saham - Prajogo Pangestu]: +6.38%
   + Segi Investindo (SINI) [Saham - Happy Hapsoro]: +6.12%
   + Raharja Energi Cepu (RATU) [Saham - Happy Hapsoro]: +4.17%
-  + DAX (Jerman) [Indeks Saham - Global]: +2.32%
+  + Copper Futures (Dr. Copper) [Komoditas]: +1.98%
   + Bukit Uluwatu Villa (BUVA) [Saham - Happy Hapsoro]: +1.96%
 
 TOP LOSERS (semua kategori):
-  - Minyak Brent [Komoditas]: -6.37%
+  - VIX - Index Volatilitas [Volatilitas]: -9.63%
   - Barito Renewables Energy (BREN) [Saham - Prajogo Pangestu]: -6.16%
-  - Petrindo Jaya Kreasi (CUAN) [Saham - Prajogo Pangestu]: -5.59%
-  - Barito Pacific (BRPT) [Saham - Prajogo Pangestu]: -5.00%
-  - Minyak WTI [Komoditas]: -4.15%
+  - TLT - US Treasury 20Y+ ETF [Obligasi/Yield]: +nan%
+  - HYG - High Yield Corp Bond ETF [Obligasi/Yield]: +nan%
+  - EEM - Emerging Markets ETF [Indeks Saham - Global]: +nan%
 
 FOLLOW THE MONEY - ANALISIS ARUS DANA:
-  - DXY naik +0.26% -> dolar menguat, biasanya tekan aset berisiko & komoditas (risk-off)
-  - Yield US10Y naik +0.28% -> ekspektasi suku bunga/inflasi tinggi, tekan saham & emas (risk-off)
-  - VIX naik +0.76% -> kecemasan pasar meningkat (risk-off)
-  - HYG (obligasi high yield) turun -0.07% -> spread kredit melebar, investor menghindari risiko (risk-off)
-  - Tembaga (Dr. Copper) naik +0.76% -> ekspektasi permintaan industri/pertumbuhan global menguat (risk-on)
-  - USD/JPY naik +0.12% (Yen melemah) -> carry trade aktif, nafsu risiko tinggi (risk-on)
-  - Emas -0.43% & BTC -3.42% bergerak searah -> sinyal campuran, tidak dominan satu arah
-  - IHSG unggul +0.29 poin % dari S&P 500 -> indikasi rotasi dana ke pasar Indonesia/EM
+  - DXY naik +0.11% -> dolar menguat, biasanya tekan aset berisiko & komoditas (risk-off)
+  - Yield US10Y naik +0.34% -> ekspektasi suku bunga/inflasi tinggi, tekan saham & emas (risk-off)
+  - VIX turun -9.63% -> kecemasan pasar mereda (risk-on)
+  - HYG (obligasi high yield) turun +nan% -> spread kredit melebar, investor menghindari risiko (risk-off)
+  - Tembaga (Dr. Copper) naik +1.98% -> ekspektasi permintaan industri/pertumbuhan global menguat (risk-on)
+  - USD/JPY naik +0.09% (Yen melemah) -> carry trade aktif, nafsu risiko tinggi (risk-on)
+  - Emas naik (+0.88%) sementara BTC turun (-1.94%) -> pola klasik 'flight to safety' (risk-off)
+  - IHSG tertinggal -0.92 poin % dari S&P 500 -> dana relatif lebih memilih pasar AS/DM
 
   [Konteks siklus] Yield Curve US10Y-3M: +0.07% -> Normal (landai positif)
 
-Skor sentimen: -1
+Skor sentimen: -2
 Kesimpulan: Risk-off ringan: sedikit lebih banyak sinyal mendukung aset aman, tapi belum dominan penuh.
 
 Catatan: ini sintesis rule-based dari data harga historis, BUKAN rekomendasi investasi atau nasihat keuangan berlisensi. Selalu cross-check dengan analisis lain dan sesuaikan profil risiko Anda.
 
 BERITA TERBARU (30 headline masuk):
+  * BPS Respons Video Viral Pengeluaran Rp22 Ribu Bukan Orang Miskin [CNN Indonesia - Ekonomi]
+  * PLN Siapkan 5.550 SPKLU Buka 24 Jam Layani Pemudik Selama Nataru [CNN Indonesia - Ekonomi]
   * Kementerian ESDM Pastikan Pasokan BBM Aman untuk Libur Nataru [CNN Indonesia - Ekonomi]
   * Realisasi Investasi RI Seret, Ekonom Senior Minta Negara Turun Tangan [CNN Indonesia - Ekonomi]
   * Kemenko Perekonomian Komitmen 4 Aksi Cegah Korupsi Perkuat Tata Kelola [CNN Indonesia - Ekonomi]
-  * Warga Eropa Diimbau Pegang Uang Tunai Jaga-jaga Bank Kena Serang Siber [CNN Indonesia - Ekonomi]
-  * FOTO: BI Selenggarakan Layanan Penukaran Uang Sambut Libur Nataru [CNN Indonesia - Ekonomi]
 
 (Ringkasan otomatis dari Yahoo Finance & RSS feed)
