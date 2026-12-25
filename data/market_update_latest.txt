@@ -1,38 +1,38 @@
-MARKET UPDATE - 24 December 2026, 15:34 WIB
+MARKET UPDATE - 25 December 2026, 01:57 WIB
 
-USD/IDR: 18442 (+0.22%)
+USD/IDR: 18347 (-0.55%)
 
 DETAIL IHSG vs KAWASAN ASIA:
   IHSG: 5189.21 (+0.05%)
-  vs Nikkei 225 (Jepang): -1.34% (selisih +1.39 poin %)
-  vs Hang Seng (Hong Kong): +0.46% (selisih -0.41 poin %)
-  vs Shanghai Composite (China): +0.14% (selisih -0.09 poin %)
-  vs Straits Times (Singapura): +0.41% (selisih -0.36 poin %)
-  Kesimpulan: IHSG unggul dari: Nikkei 225 (Jepang); tertinggal dari: Hang Seng (Hong Kong), Shanghai Composite (China), Straits Times (Singapura).
+  vs Nikkei 225 (Jepang): +0.48% (selisih -0.43 poin %)
+  vs Hang Seng (Hong Kong): +1.63% (selisih -1.58 poin %)
+  vs Shanghai Composite (China): +0.50% (selisih -0.45 poin %)
+  vs Straits Times (Singapura): +0.46% (selisih -0.41 poin %)
+  Kesimpulan: IHSG tertinggal dari SELURUH indeks kawasan Asia yang dipantau -> kekuatan relatif rendah.
 
 TOP GAINERS (semua kategori):
   + Petrosea (PTRO) [Saham - Prajogo Pangestu]: +6.38%
   + Segi Investindo (SINI) [Saham - Happy Hapsoro]: +6.12%
-  + Bitcoin/USD [Kripto]: +5.29%
+  + Bitcoin/USD [Kripto]: +5.33%
   + Raharja Energi Cepu (RATU) [Saham - Happy Hapsoro]: +4.17%
-  + Copper Futures (Dr. Copper) [Komoditas]: +2.24%
+  + Bukit Uluwatu Villa (BUVA) [Saham - Happy Hapsoro]: +1.96%
 
 TOP LOSERS (semua kategori):
   - Barito Renewables Energy (BREN) [Saham - Prajogo Pangestu]: -6.16%
   - Petrindo Jaya Kreasi (CUAN) [Saham - Prajogo Pangestu]: -5.59%
-  - Barito Pacific (BRPT) [Saham - Prajogo Pangestu]: -5.00%
-  - Chandra Daya Investasi (CDIA) [Saham - Prajogo Pangestu]: -3.49%
-  - VIX - Index Volatilitas [Volatilitas]: -3.32%
+  - TLT - US Treasury 20Y+ ETF [Obligasi/Yield]: +nan%
+  - HYG - High Yield Corp Bond ETF [Obligasi/Yield]: +nan%
+  - EEM - Emerging Markets ETF [Indeks Saham - Global]: +nan%
 
 FOLLOW THE MONEY - ANALISIS ARUS DANA:
-  - DXY turun -0.35% -> dolar melemah, biasanya dukung aset berisiko & komoditas (risk-on)
-  - Yield US10Y naik +0.34% -> ekspektasi suku bunga/inflasi tinggi, tekan saham & emas (risk-off)
-  - VIX turun -3.32% -> kecemasan pasar mereda (risk-on)
-  - HYG (obligasi high yield) naik +0.13% -> spread kredit menyempit, nafsu risiko investor meningkat (risk-on)
-  - Tembaga (Dr. Copper) naik +2.24% -> ekspektasi permintaan industri/pertumbuhan global menguat (risk-on)
-  - USD/JPY naik +0.20% (Yen melemah) -> carry trade aktif, nafsu risiko tinggi (risk-on)
-  - Emas +1.17% & BTC +5.29% bergerak searah -> sinyal campuran, tidak dominan satu arah
-  - IHSG tertinggal -0.67 poin % dari S&P 500 -> dana relatif lebih memilih pasar AS/DM
+  - DXY turun -0.29% -> dolar melemah, biasanya dukung aset berisiko & komoditas (risk-on)
+  - Yield US10Y turun +0.00% -> ekspektasi suku bunga melunak, biasanya dukung saham & emas (risk-on)
+  - VIX turun -5.48% -> kecemasan pasar mereda (risk-on)
+  - HYG (obligasi high yield) turun +nan% -> spread kredit melebar, investor menghindari risiko (risk-off)
+  - Tembaga (Dr. Copper) naik +1.89% -> ekspektasi permintaan industri/pertumbuhan global menguat (risk-on)
+  - USD/JPY naik +0.04% (Yen melemah) -> carry trade aktif, nafsu risiko tinggi (risk-on)
+  - Emas +0.78% & BTC +5.33% bergerak searah -> sinyal campuran, tidak dominan satu arah
+  - IHSG tertinggal -0.66 poin % dari S&P 500 -> dana relatif lebih memilih pasar AS/DM
 
   [Konteks siklus] Yield Curve US10Y-3M: +0.07% -> Normal (landai positif)
 
@@ -41,11 +41,11 @@ Kesimpulan: RISK-ON kuat: mayoritas sinyal makro condong ke aset berisiko (saham
 
 Catatan: ini sintesis rule-based dari data harga historis, BUKAN rekomendasi investasi atau nasihat keuangan berlisensi. Selalu cross-check dengan analisis lain dan sesuaikan profil risiko Anda.
 
-BERITA TERBARU (45 headline masuk):
-  * Ekspor Sawit ke Eropa Bebas Pungutan Lewat IEU-CEPA, Segini Kuotanya [Detik Finance]
-  * Stok BBM Ditambah, Pasokan Saat Nataru Dijamin Aman [Detik Finance]
-  * Komisaris PHE Cek Pengeboran Sumur di Indramayu Jelang Nataru [Detik Finance]
-  * Hadapi Lonjakan Mobilitas Nataru, BPH Migas Pantau Stok BBM di Sulut [Detik Finance]
-  * BI Beri Kemudahan Eksportir Terpilih Beli Valas di 2027 [Detik Finance]
+BERITA TERBARU (30 headline masuk):
+  * Kementerian PU Pastikan Jalan Bekasi-Karawang Bebas Lubang [CNN Indonesia - Ekonomi]
+  * Bank Thailand, Malaysia, India Siaga Hadapi Serangan Siber Saat Nataru [CNN Indonesia - Ekonomi]
+  * Ekspor Udang RI Rp28,18 T per Oktober 2026 [CNN Indonesia - Ekonomi]
+  * KKP Bakal Pinjam Rp36,84 T Buat Pengadaan 1.582 Kapal Ikan [CNN Indonesia - Ekonomi]
+  * Konsumen LRT City Terima Refund 100 Persen, Apresiasi Danantara [CNN Indonesia - Ekonomi]
 
 (Ringkasan otomatis dari Yahoo Finance & RSS feed)
