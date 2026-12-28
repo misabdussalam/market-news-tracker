@@ -1,0 +1,51 @@
+MARKET UPDATE - 28 December 2026, 01:45 WIB
+
+USD/IDR: 18347 (-0.55%)
+
+DETAIL IHSG vs KAWASAN ASIA:
+  IHSG: 5189.21 (+0.05%)
+  vs Nikkei 225 (Jepang): -0.50% (selisih +0.55 poin %)
+  vs Hang Seng (Hong Kong): +0.46% (selisih -0.41 poin %)
+  vs Shanghai Composite (China): -0.73% (selisih +0.78 poin %)
+  vs Straits Times (Singapura): -0.22% (selisih +0.27 poin %)
+  Kesimpulan: IHSG unggul dari: Nikkei 225 (Jepang), Shanghai Composite (China), Straits Times (Singapura); tertinggal dari: Hang Seng (Hong Kong).
+
+TOP GAINERS (semua kategori):
+  + Petrosea (PTRO) [Saham - Prajogo Pangestu]: +6.38%
+  + Segi Investindo (SINI) [Saham - Happy Hapsoro]: +6.12%
+  + Raharja Energi Cepu (RATU) [Saham - Happy Hapsoro]: +4.17%
+  + Bukit Uluwatu Villa (BUVA) [Saham - Happy Hapsoro]: +1.96%
+  + DAX (Jerman) [Indeks Saham - Global]: +1.41%
+
+TOP LOSERS (semua kategori):
+  - Barito Renewables Energy (BREN) [Saham - Prajogo Pangestu]: -6.16%
+  - Petrindo Jaya Kreasi (CUAN) [Saham - Prajogo Pangestu]: -5.59%
+  - VIX - Index Volatilitas [Volatilitas]: -5.48%
+  - Barito Pacific (BRPT) [Saham - Prajogo Pangestu]: -5.00%
+  - Chandra Daya Investasi (CDIA) [Saham - Prajogo Pangestu]: -3.49%
+
+FOLLOW THE MONEY - ANALISIS ARUS DANA:
+  - DXY naik +0.06% -> dolar menguat, biasanya tekan aset berisiko & komoditas (risk-off)
+  - Yield US10Y turun +0.00% -> ekspektasi suku bunga melunak, biasanya dukung saham & emas (risk-on)
+  - VIX turun -5.48% -> kecemasan pasar mereda (risk-on)
+  - HYG (obligasi high yield) naik +0.22% -> spread kredit menyempit, nafsu risiko investor meningkat (risk-on)
+  - Tembaga (Dr. Copper) naik +0.67% -> ekspektasi permintaan industri/pertumbuhan global menguat (risk-on)
+  - USD/JPY naik +0.25% (Yen melemah) -> carry trade aktif, nafsu risiko tinggi (risk-on)
+  - Emas -0.32% & BTC -0.74% bergerak searah -> sinyal campuran, tidak dominan satu arah
+  - IHSG tertinggal -0.66 poin % dari S&P 500 -> dana relatif lebih memilih pasar AS/DM
+
+  [Konteks siklus] Yield Curve US10Y-3M: +0.07% -> Normal (landai positif)
+
+Skor sentimen: +3
+Kesimpulan: RISK-ON kuat: mayoritas sinyal makro condong ke aset berisiko (saham, kripto, komoditas industri). Aset aman (emas, obligasi, USD) relatif kurang diminati saat ini.
+
+Catatan: ini sintesis rule-based dari data harga historis, BUKAN rekomendasi investasi atau nasihat keuangan berlisensi. Selalu cross-check dengan analisis lain dan sesuaikan profil risiko Anda.
+
+BERITA TERBARU (30 headline masuk):
+  * PU Siagakan Mobil Toilet hingga Tangki Air di 34 Titik Selama Nataru [CNN Indonesia - Ekonomi]
+  * Membaca Arah Rupiah 2027 Lewat Skenario The Fed, MSCI dan Harga Minyak [CNN Indonesia - Ekonomi]
+  * IHSG Diramal Lesu Mengawali Pekan Terakhir 2026 [CNN Indonesia - Ekonomi]
+  * Pilihan Saham Pendulang Cuan di Pekan Terakhir Perdagangan Bursa [CNN Indonesia - Ekonomi]
+  * Cerita Fitriani Kelola Empat Outlet BRILink Agen Bermodal Rp2 Juta [CNN Indonesia - Ekonomi]
+
+(Ringkasan otomatis dari Yahoo Finance & RSS feed)
