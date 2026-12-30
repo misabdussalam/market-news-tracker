@@ -1,51 +1,50 @@
-MARKET UPDATE - 30 December 2026, 02:18 WIB
+MARKET UPDATE - 30 December 2026, 16:16 WIB
 
 USD/IDR: 18458 (-0.02%)
 
 DETAIL IHSG vs KAWASAN ASIA:
-  IHSG: 5135.65 (-0.74%)
-  vs Nikkei 225 (Jepang): +1.85% (selisih -2.59 poin %)
-  vs Hang Seng (Hong Kong): +0.80% (selisih -1.54 poin %)
-  vs Shanghai Composite (China): +0.16% (selisih -0.90 poin %)
-  vs Straits Times (Singapura): +0.98% (selisih -1.72 poin %)
-  Kesimpulan: IHSG tertinggal dari SELURUH indeks kawasan Asia yang dipantau -> kekuatan relatif rendah.
+  IHSG: 5151.49 (+0.60%)
+  vs Nikkei 225 (Jepang): +1.35% (selisih -0.75 poin %)
+  vs Hang Seng (Hong Kong): +0.50% (selisih +0.10 poin %)
+  vs Shanghai Composite (China): +nan% (selisih +nan poin %)
+  vs Straits Times (Singapura): +1.28% (selisih -0.68 poin %)
+  Kesimpulan: IHSG unggul dari: Hang Seng (Hong Kong); tertinggal dari: Nikkei 225 (Jepang), Shanghai Composite (China), Straits Times (Singapura).
 
 TOP GAINERS (semua kategori):
-  + Petrosea (PTRO) [Saham - Prajogo Pangestu]: +4.74%
-  + Segi Investindo (SINI) [Saham - Happy Hapsoro]: +3.48%
-  + Barito Pacific (BRPT) [Saham - Prajogo Pangestu]: +2.31%
-  + Bukit Uluwatu Villa (BUVA) [Saham - Happy Hapsoro]: +2.05%
-  + Petrindo Jaya Kreasi (CUAN) [Saham - Prajogo Pangestu]: +1.86%
+  + Chandra Asri Petrochemical (TPIA) [Saham - Prajogo Pangestu]: +11.52%
+  + Segi Investindo (SINI) [Saham - Happy Hapsoro]: +6.95%
+  + Petrindo Jaya Kreasi (CUAN) [Saham - Prajogo Pangestu]: +3.73%
+  + Barito Renewables Energy (BREN) [Saham - Prajogo Pangestu]: +3.14%
+  + VIX - Index Volatilitas [Volatilitas]: +2.96%
 
 TOP LOSERS (semua kategori):
-  - Minyak Brent [Komoditas]: -4.34%
-  - Minyak WTI [Komoditas]: -2.17%
-  - TLT - US Treasury 20Y+ ETF [Obligasi/Yield]: +nan%
-  - HYG - High Yield Corp Bond ETF [Obligasi/Yield]: +nan%
-  - EEM - Emerging Markets ETF [Indeks Saham - Global]: +nan%
+  - Minyak Brent [Komoditas]: -5.02%
+  - Nasdaq Composite (AS) [Indeks Saham - Global]: -0.63%
+  - Dow Jones (AS) [Indeks Saham - Global]: -0.60%
+  - S&P 500 (AS) [Indeks Saham - Global]: -0.53%
+  - Shanghai Composite (China) [Indeks Saham - Global]: +nan%
 
 FOLLOW THE MONEY - ANALISIS ARUS DANA:
-  - DXY naik +0.36% -> dolar menguat, biasanya tekan aset berisiko & komoditas (risk-off)
-  - Yield US10Y naik +0.56% -> ekspektasi suku bunga/inflasi tinggi, tekan saham & emas (risk-off)
-  - VIX naik +0.78% -> kecemasan pasar meningkat (risk-off)
-  - HYG (obligasi high yield) turun +nan% -> spread kredit melebar, investor menghindari risiko (risk-off)
-  - Tembaga (Dr. Copper) naik +0.79% -> ekspektasi permintaan industri/pertumbuhan global menguat (risk-on)
-  - USD/JPY naik +0.07% (Yen melemah) -> carry trade aktif, nafsu risiko tinggi (risk-on)
-  - Emas -1.23% & BTC -1.60% bergerak searah -> sinyal campuran, tidak dominan satu arah
-  - IHSG tertinggal -0.40 poin % dari S&P 500 -> dana relatif lebih memilih pasar AS/DM
+  - DXY naik +0.01% -> dolar menguat, biasanya tekan aset berisiko & komoditas (risk-off)
+  - Yield US10Y naik +0.04% -> ekspektasi suku bunga/inflasi tinggi, tekan saham & emas (risk-off)
+  - VIX naik +2.96% -> kecemasan pasar meningkat (risk-off)
+  - HYG (obligasi high yield) turun -0.12% -> spread kredit melebar, investor menghindari risiko (risk-off)
+  - Tembaga (Dr. Copper) naik +2.39% -> ekspektasi permintaan industri/pertumbuhan global menguat (risk-on)
+  - USD/JPY turun -0.15% (Yen menguat) -> unwind carry trade, biasanya dibarengi aksi jual aset berisiko (risk-off)
+  - IHSG unggul +1.13 poin % dari S&P 500 -> indikasi rotasi dana ke pasar Indonesia/EM
 
-  [Konteks siklus] Yield Curve US10Y-3M: +0.07% -> Normal (landai positif)
+  [Konteks siklus] Yield Curve US10Y-3M: +0.08% -> Normal (landai positif)
 
 Skor sentimen: -3
 Kesimpulan: RISK-OFF kuat: mayoritas sinyal makro condong ke aset aman (USD, US Treasury, emas). Aset berisiko (saham, kripto) cenderung tertekan.
 
 Catatan: ini sintesis rule-based dari data harga historis, BUKAN rekomendasi investasi atau nasihat keuangan berlisensi. Selalu cross-check dengan analisis lain dan sesuaikan profil risiko Anda.
 
-BERITA TERBARU (45 headline masuk):
-  * Wujudkan Rumah Impian pada 2027, Simak Panduan Pengajuan BRI KPR! [Detik Finance]
-  * BUMN Dipangkas Besar-besaran [Detik Finance]
-  * Pertamina Bawa Pulang 2,4 Juta Barel Minyak dari Aljazair &amp; Malaysia ke RI [Detik Finance]
-  * Aturan PNBP Tambang Terbaru Ancam Laba Emiten [Detik Finance]
-  * Amran: Minat Investasi di RI Rp 17.000 T, tapi Realisasi Hanya 10% [Detik Finance]
+BERITA TERBARU (30 headline masuk):
+  * Tarif Listrik dan Gas di Singapura Bakal Naik pada Awal 2027 [CNN Indonesia - Ekonomi]
+  * Danantara Bidik Imbal Hasil Dua Digit dalam 3-5 Tahun [CNN Indonesia - Ekonomi]
+  * Profil Supra Sekuritas yang Terseret Kasus Goreng Saham DSSA [CNN Indonesia - Ekonomi]
+  * Kenapa Lapak Rokok Ilegal Masih Menjamur di Jakarta? [CNN Indonesia - Ekonomi]
+  * Bahlil soal Isu Pertalite Rp12 Ribu: Saya Tak Tahu dari Mana Angka Itu [CNN Indonesia - Ekonomi]
 
 (Ringkasan otomatis dari Yahoo Finance & RSS feed)
