@@ -1,6 +1,6 @@
-MARKET UPDATE - 31 December 2026, 16:10 WIB
+MARKET UPDATE - 01 January 2027, 02:16 WIB
 
-USD/IDR: 18491 (+0.10%)
+USD/IDR: 18478 (+0.03%)
 
 DETAIL IHSG vs KAWASAN ASIA:
   IHSG: 5151.49 (+0.60%)
@@ -12,38 +12,38 @@ DETAIL IHSG vs KAWASAN ASIA:
 
 TOP GAINERS (semua kategori):
   + Chandra Asri Petrochemical (TPIA) [Saham - Prajogo Pangestu]: +11.52%
-  + VIX - Index Volatilitas [Volatilitas]: +8.50%
   + Segi Investindo (SINI) [Saham - Happy Hapsoro]: +6.95%
+  + VIX - Index Volatilitas [Volatilitas]: +5.17%
   + Petrindo Jaya Kreasi (CUAN) [Saham - Prajogo Pangestu]: +3.73%
   + Barito Renewables Energy (BREN) [Saham - Prajogo Pangestu]: +3.14%
 
 TOP LOSERS (semua kategori):
-  - Nasdaq Composite (AS) [Indeks Saham - Global]: -1.28%
-  - TLT - US Treasury 20Y+ ETF [Obligasi/Yield]: -1.26%
-  - Bitcoin/USD [Kripto]: -1.09%
-  - S&P 500 (AS) [Indeks Saham - Global]: -1.04%
+  - Bitcoin/USD [Kripto]: -1.52%
   - Shanghai Composite (China) [Indeks Saham - Global]: +nan%
+  - TLT - US Treasury 20Y+ ETF [Obligasi/Yield]: +nan%
+  - HYG - High Yield Corp Bond ETF [Obligasi/Yield]: +nan%
+  - EEM - Emerging Markets ETF [Indeks Saham - Global]: +nan%
 
 FOLLOW THE MONEY - ANALISIS ARUS DANA:
-  - DXY naik +0.23% -> dolar menguat, biasanya tekan aset berisiko & komoditas (risk-off)
-  - Yield US10Y naik +2.51% -> ekspektasi suku bunga/inflasi tinggi, tekan saham & emas (risk-off)
-  - VIX naik +8.50% -> kecemasan pasar meningkat (risk-off)
-  - HYG (obligasi high yield) turun -0.36% -> spread kredit melebar, investor menghindari risiko (risk-off)
-  - USD/JPY naik +0.04% (Yen melemah) -> carry trade aktif, nafsu risiko tinggi (risk-on)
-  - IHSG unggul +1.64 poin % dari S&P 500 -> indikasi rotasi dana ke pasar Indonesia/EM
+  - DXY naik +0.42% -> dolar menguat, biasanya tekan aset berisiko & komoditas (risk-off)
+  - Yield US10Y naik +2.85% -> ekspektasi suku bunga/inflasi tinggi, tekan saham & emas (risk-off)
+  - VIX naik +5.17% -> kecemasan pasar meningkat (risk-off)
+  - HYG (obligasi high yield) turun +nan% -> spread kredit melebar, investor menghindari risiko (risk-off)
+  - USD/JPY turun -0.19% (Yen menguat) -> unwind carry trade, biasanya dibarengi aksi jual aset berisiko (risk-off)
+  - IHSG unggul +1.50 poin % dari S&P 500 -> indikasi rotasi dana ke pasar Indonesia/EM
 
   [Konteks siklus] Yield Curve US10Y-3M: +0.09% -> Normal (landai positif)
 
-Skor sentimen: -2
-Kesimpulan: Risk-off ringan: sedikit lebih banyak sinyal mendukung aset aman, tapi belum dominan penuh.
+Skor sentimen: -4
+Kesimpulan: RISK-OFF kuat: mayoritas sinyal makro condong ke aset aman (USD, US Treasury, emas). Aset berisiko (saham, kripto) cenderung tertekan.
 
 Catatan: ini sintesis rule-based dari data harga historis, BUKAN rekomendasi investasi atau nasihat keuangan berlisensi. Selalu cross-check dengan analisis lain dan sesuaikan profil risiko Anda.
 
-BERITA TERBARU (45 headline masuk):
-  * Pembangunan Kanal Oboh 16 Km di Aceh Mulai Dikaji [Detik Finance]
-  * Pelebaran Jalan di Jalur Maut Muaro Bungo-Jambi Disiapkan [Detik Finance]
-  * PNBP Transportasi Laut Tembus Rp 6,8 Triliun, Lampaui Target 20% [Detik Finance]
-  * 16,8 Juta Orang Gunakan Angkutan Umum Saat Liburan Natal-Tahun Baru [Detik Finance]
-  * Kilang LPG Cilamaya Kebakaran, PT ENP Buka Suara [Detik Finance]
+BERITA TERBARU (30 headline masuk):
+  * Raksasa Supermarket Australia Rugi Rp12 T Gara-gara Serangan Siber [CNN Indonesia - Ekonomi]
+  * OJK Perintahkan Tutup 21 Rekening Saham dalam Kasus GULA [CNN Indonesia - Ekonomi]
+  * 3 Peraturan Mulai Berlaku 1 Januari 2027: Zero ODOL hingga UMP [CNN Indonesia - Ekonomi]
+  * OJK Jatuhkan Sanksi ke 3 Emiten, Denda Tembus Rp3,68 M [CNN Indonesia - Ekonomi]
+  * Mendag Beber soal Tarif 0% Ekspor CPO dan Minyak Inti Sawit ke Eropa [CNN Indonesia - Ekonomi]
 
 (Ringkasan otomatis dari Yahoo Finance & RSS feed)
