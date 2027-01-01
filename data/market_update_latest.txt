@@ -1,14 +1,14 @@
-MARKET UPDATE - 01 January 2027, 02:16 WIB
+MARKET UPDATE - 01 January 2027, 16:30 WIB
 
-USD/IDR: 18478 (+0.03%)
+USD/IDR: 18418 (-0.32%)
 
 DETAIL IHSG vs KAWASAN ASIA:
   IHSG: 5151.49 (+0.60%)
   vs Nikkei 225 (Jepang): +0.50% (selisih +0.10 poin %)
-  vs Hang Seng (Hong Kong): +1.01% (selisih -0.41 poin %)
-  vs Shanghai Composite (China): +nan% (selisih +nan poin %)
-  vs Straits Times (Singapura): -0.64% (selisih +1.24 poin %)
-  Kesimpulan: IHSG unggul dari: Nikkei 225 (Jepang), Straits Times (Singapura); tertinggal dari: Hang Seng (Hong Kong), Shanghai Composite (China).
+  vs Hang Seng (Hong Kong): +0.22% (selisih +0.38 poin %)
+  vs Shanghai Composite (China): +0.76% (selisih -0.16 poin %)
+  vs Straits Times (Singapura): -0.24% (selisih +0.84 poin %)
+  Kesimpulan: IHSG unggul dari: Nikkei 225 (Jepang), Hang Seng (Hong Kong), Straits Times (Singapura); tertinggal dari: Shanghai Composite (China).
 
 TOP GAINERS (semua kategori):
   + Chandra Asri Petrochemical (TPIA) [Saham - Prajogo Pangestu]: +11.52%
@@ -18,32 +18,32 @@ TOP GAINERS (semua kategori):
   + Barito Renewables Energy (BREN) [Saham - Prajogo Pangestu]: +3.14%
 
 TOP LOSERS (semua kategori):
-  - Bitcoin/USD [Kripto]: -1.52%
-  - Shanghai Composite (China) [Indeks Saham - Global]: +nan%
-  - TLT - US Treasury 20Y+ ETF [Obligasi/Yield]: +nan%
-  - HYG - High Yield Corp Bond ETF [Obligasi/Yield]: +nan%
-  - EEM - Emerging Markets ETF [Indeks Saham - Global]: +nan%
+  - TLT - US Treasury 20Y+ ETF [Obligasi/Yield]: -1.74%
+  - Nasdaq Composite (AS) [Indeks Saham - Global]: -0.96%
+  - S&P 500 (AS) [Indeks Saham - Global]: -0.90%
+  - Dow Jones (AS) [Indeks Saham - Global]: -0.88%
+  - HYG - High Yield Corp Bond ETF [Obligasi/Yield]: -0.66%
 
 FOLLOW THE MONEY - ANALISIS ARUS DANA:
-  - DXY naik +0.42% -> dolar menguat, biasanya tekan aset berisiko & komoditas (risk-off)
+  - DXY naik +0.41% -> dolar menguat, biasanya tekan aset berisiko & komoditas (risk-off)
   - Yield US10Y naik +2.85% -> ekspektasi suku bunga/inflasi tinggi, tekan saham & emas (risk-off)
   - VIX naik +5.17% -> kecemasan pasar meningkat (risk-off)
-  - HYG (obligasi high yield) turun +nan% -> spread kredit melebar, investor menghindari risiko (risk-off)
-  - USD/JPY turun -0.19% (Yen menguat) -> unwind carry trade, biasanya dibarengi aksi jual aset berisiko (risk-off)
+  - HYG (obligasi high yield) turun -0.66% -> spread kredit melebar, investor menghindari risiko (risk-off)
+  - USD/JPY naik +0.08% (Yen melemah) -> carry trade aktif, nafsu risiko tinggi (risk-on)
   - IHSG unggul +1.50 poin % dari S&P 500 -> indikasi rotasi dana ke pasar Indonesia/EM
 
   [Konteks siklus] Yield Curve US10Y-3M: +0.09% -> Normal (landai positif)
 
-Skor sentimen: -4
-Kesimpulan: RISK-OFF kuat: mayoritas sinyal makro condong ke aset aman (USD, US Treasury, emas). Aset berisiko (saham, kripto) cenderung tertekan.
+Skor sentimen: -2
+Kesimpulan: Risk-off ringan: sedikit lebih banyak sinyal mendukung aset aman, tapi belum dominan penuh.
 
 Catatan: ini sintesis rule-based dari data harga historis, BUKAN rekomendasi investasi atau nasihat keuangan berlisensi. Selalu cross-check dengan analisis lain dan sesuaikan profil risiko Anda.
 
-BERITA TERBARU (30 headline masuk):
-  * Raksasa Supermarket Australia Rugi Rp12 T Gara-gara Serangan Siber [CNN Indonesia - Ekonomi]
-  * OJK Perintahkan Tutup 21 Rekening Saham dalam Kasus GULA [CNN Indonesia - Ekonomi]
-  * 3 Peraturan Mulai Berlaku 1 Januari 2027: Zero ODOL hingga UMP [CNN Indonesia - Ekonomi]
-  * OJK Jatuhkan Sanksi ke 3 Emiten, Denda Tembus Rp3,68 M [CNN Indonesia - Ekonomi]
-  * Mendag Beber soal Tarif 0% Ekspor CPO dan Minyak Inti Sawit ke Eropa [CNN Indonesia - Ekonomi]
+BERITA TERBARU (45 headline masuk):
+  * Tipu-tipu Transaksi Kripto hingga Rp 22 Triliun, Pria 25 Tahun Ditangkap [Detik Finance]
+  * Pusat Konseling Singapura Kena Serangan Siber [Detik Finance]
+  * Perajin Tahu Tempe Waswas Kedelai Naik, Pemerintah Janji SPHP 100 RIbu Ton [Detik Finance]
+  * Rp 382 T Mengalir ke 25 Kawasan Ekonomi, Serap 302 Ribu Tenaga Kerja [Detik Finance]
+  * Perkuat Strategi Bisnis, XTB Satukan Investasi &amp; Trading dalam 1 Aplikasi [Detik Finance]
 
 (Ringkasan otomatis dari Yahoo Finance & RSS feed)

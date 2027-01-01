@@ -1,0 +1,49 @@
+MARKET UPDATE - 01 January 2027, 16:30 WIB
+
+USD/IDR: 18418 (-0.32%)
+
+DETAIL IHSG vs KAWASAN ASIA:
+  IHSG: 5151.49 (+0.60%)
+  vs Nikkei 225 (Jepang): +0.50% (selisih +0.10 poin %)
+  vs Hang Seng (Hong Kong): +0.22% (selisih +0.38 poin %)
+  vs Shanghai Composite (China): +0.76% (selisih -0.16 poin %)
+  vs Straits Times (Singapura): -0.24% (selisih +0.84 poin %)
+  Kesimpulan: IHSG unggul dari: Nikkei 225 (Jepang), Hang Seng (Hong Kong), Straits Times (Singapura); tertinggal dari: Shanghai Composite (China).
+
+TOP GAINERS (semua kategori):
+  + Chandra Asri Petrochemical (TPIA) [Saham - Prajogo Pangestu]: +11.52%
+  + Segi Investindo (SINI) [Saham - Happy Hapsoro]: +6.95%
+  + VIX - Index Volatilitas [Volatilitas]: +5.17%
+  + Petrindo Jaya Kreasi (CUAN) [Saham - Prajogo Pangestu]: +3.73%
+  + Barito Renewables Energy (BREN) [Saham - Prajogo Pangestu]: +3.14%
+
+TOP LOSERS (semua kategori):
+  - TLT - US Treasury 20Y+ ETF [Obligasi/Yield]: -1.74%
+  - Nasdaq Composite (AS) [Indeks Saham - Global]: -0.96%
+  - S&P 500 (AS) [Indeks Saham - Global]: -0.90%
+  - Dow Jones (AS) [Indeks Saham - Global]: -0.88%
+  - HYG - High Yield Corp Bond ETF [Obligasi/Yield]: -0.66%
+
+FOLLOW THE MONEY - ANALISIS ARUS DANA:
+  - DXY naik +0.41% -> dolar menguat, biasanya tekan aset berisiko & komoditas (risk-off)
+  - Yield US10Y naik +2.85% -> ekspektasi suku bunga/inflasi tinggi, tekan saham & emas (risk-off)
+  - VIX naik +5.17% -> kecemasan pasar meningkat (risk-off)
+  - HYG (obligasi high yield) turun -0.66% -> spread kredit melebar, investor menghindari risiko (risk-off)
+  - USD/JPY naik +0.08% (Yen melemah) -> carry trade aktif, nafsu risiko tinggi (risk-on)
+  - IHSG unggul +1.50 poin % dari S&P 500 -> indikasi rotasi dana ke pasar Indonesia/EM
+
+  [Konteks siklus] Yield Curve US10Y-3M: +0.09% -> Normal (landai positif)
+
+Skor sentimen: -2
+Kesimpulan: Risk-off ringan: sedikit lebih banyak sinyal mendukung aset aman, tapi belum dominan penuh.
+
+Catatan: ini sintesis rule-based dari data harga historis, BUKAN rekomendasi investasi atau nasihat keuangan berlisensi. Selalu cross-check dengan analisis lain dan sesuaikan profil risiko Anda.
+
+BERITA TERBARU (45 headline masuk):
+  * Tipu-tipu Transaksi Kripto hingga Rp 22 Triliun, Pria 25 Tahun Ditangkap [Detik Finance]
+  * Pusat Konseling Singapura Kena Serangan Siber [Detik Finance]
+  * Perajin Tahu Tempe Waswas Kedelai Naik, Pemerintah Janji SPHP 100 RIbu Ton [Detik Finance]
+  * Rp 382 T Mengalir ke 25 Kawasan Ekonomi, Serap 302 Ribu Tenaga Kerja [Detik Finance]
+  * Perkuat Strategi Bisnis, XTB Satukan Investasi &amp; Trading dalam 1 Aplikasi [Detik Finance]
+
+(Ringkasan otomatis dari Yahoo Finance & RSS feed)
